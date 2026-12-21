@@ -8,18 +8,20 @@ Last updated 2026-12-21.
 
 - Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`tools/ores/v1/`, recolors in `tools/ores/v2/`), mese and diamond generated (`tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
-- Later: cover extra-material mods once the base ores are done (ore/lump/ingot/block textures in the same style): `moreores` (silver, mithril), and check `magic_materials` and `basic_materials` too. Reuse the ore overlay approach; Strata also has silver, quartz, etc. overlays.
 - Not started: clay brick, obsidian & obsidian brick/block, metal blocks (will need their own block overlay/style separate from the stone/sandstone `mtgwa_block_overlay.png`), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
 
 ## Notes
 
+- Other mods (not counted below): `moreores:silver_block` is done (`tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`tools/metal_blocks/v12/`), silver and mithril ores are done (`tools/ores/v5/`), `basic_materials:brass_block` is done (`tools/metal_blocks/v13/`).
+- Scope: the only other-mod nodes in this pack are those `moreores` ones and brass. Further mod support goes in separate extension texture packs.
+- Metal block colours: steel is neutral grey (`tools/metal_blocks/v4/`). Cool blue (option A in `tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Overrides are per node: nodes sharing a done texture still show the old one until added to override.txt.
 - Still on the old dirt: the other dirt_with_* nodes (footsteps, litter).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 38 of 447
+Done: 46 of 447
 
-## Full blocks (world-align candidates) (38/123)
+## Full blocks (world-align candidates) (46/123)
 
 ### bones
 
@@ -39,20 +41,20 @@ Done: 38 of 447
 - [ ] default_aspen_wood.png
 - [ ] default_bookshelf.png
 - [ ] default_brick.png
-- [ ] default_bronze_block.png
+- [x] default_bronze_block.png
 - [ ] default_cactus_side.png
 - [ ] default_cactus_top.png
 - [ ] default_chest_front.png
 - [ ] default_chest_lock.png
 - [ ] default_chest_side.png
 - [ ] default_chest_top.png
-- [ ] default_clay.png
+- [x] default_clay.png
 - [ ] default_cloud.png
-- [ ] default_coal_block.png
+- [x] default_coal_block.png
 - [x] default_cobble.png
 - [ ] default_coniferous_litter.png
 - [ ] default_coniferous_litter_side.png
-- [ ] default_copper_block.png
+- [x] default_copper_block.png
 - [ ] default_coral_brown.png
 - [ ] default_coral_orange.png
 - [ ] default_coral_skeleton.png
@@ -75,10 +77,10 @@ Done: 38 of 447
 - [ ] default_furnace_front_active.png
 - [ ] default_furnace_side.png
 - [ ] default_furnace_top.png
-- [ ] default_gold_block.png
+- [x] default_gold_block.png
 - [x] default_grass.png
 - [x] default_grass_side.png
-- [ ] default_gravel.png
+- [x] default_gravel.png
 - [ ] default_ice.png
 - [ ] default_jungletree.png
 - [ ] default_jungletree_top.png
@@ -113,13 +115,13 @@ Done: 38 of 447
 - [x] default_silver_sandstone_brick.png
 - [x] default_snow.png
 - [x] default_snow_side.png
-- [ ] default_steel_block.png
+- [x] default_steel_block.png
 - [x] default_stone.png
 - [x] default_stone_block.png
 - [x] default_stone_brick.png
 - [ ] default_stones.png
 - [ ] default_stones_side.png
-- [ ] default_tin_block.png
+- [x] default_tin_block.png
 - [ ] default_tree.png
 - [ ] default_tree_top.png
 - [ ] default_wood.png
