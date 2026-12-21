@@ -7,21 +7,27 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 Last updated 2026-12-21.
 
 - Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
+- Trees: apple bark and cut top (`tools/trees/v3/`) and apple planks with stairs and slabs (`tools/planks/v4/`, one 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
+- Apple wood is done and liked: bark, top, planks, fence, rail and gate (gate and fence sources in `tools/fences/v1/`).
+- Pine bark and top are done (`tools/trees/pine_v2/`, top from `pine_v1`); warm pine planks (`tools/planks/v7/`) done too.
+- Jungle, acacia, aspen: fence outlines are good, but plank colours may need tweaking. Trunks still to do.
+- Idea: other patterns for the full plank nodes.
+- `tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `tools/planks/v7/gen.py` after it to keep the warm pine.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`tools/ores/v1/`, recolors in `tools/ores/v2/`), mese and diamond generated (`tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
 - Not started: clay brick, obsidian & obsidian brick/block, metal blocks (will need their own block overlay/style separate from the stone/sandstone `mtgwa_block_overlay.png`), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
 
 ## Notes
 
 - Other mods (not counted below): `moreores:silver_block` is done (`tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`tools/metal_blocks/v12/`), silver and mithril ores are done (`tools/ores/v5/`), `basic_materials:brass_block` is done (`tools/metal_blocks/v13/`).
-- Scope: the only other-mod nodes in this pack are those `moreores` ones and brass. Further mod support goes in separate extension texture packs.
+- Scope: other mods covered are `moretrees` (all of it), those `moreores` ones and brass. Further mod support goes in separate extension texture packs.
 - Metal block colours: steel is neutral grey (`tools/metal_blocks/v4/`). Cool blue (option A in `tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Overrides are per node: nodes sharing a done texture still show the old one until added to override.txt.
 - Still on the old dirt: the other dirt_with_* nodes (footsteps).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 56 of 447
+Done: 64 of 547
 
-## Full blocks (world-align candidates) (56/123)
+## Full blocks (world-align candidates) (62/163)
 
 ### bones
 
@@ -35,10 +41,10 @@ Done: 56 of 447
 
 - [ ] default_acacia_tree.png
 - [ ] default_acacia_tree_top.png
-- [ ] default_acacia_wood.png
+- [~] default_acacia_wood.png
 - [ ] default_aspen_tree.png
 - [ ] default_aspen_tree_top.png
-- [ ] default_aspen_wood.png
+- [~] default_aspen_wood.png
 - [ ] default_bookshelf.png
 - [ ] default_brick.png
 - [x] default_bronze_block.png
@@ -84,7 +90,7 @@ Done: 56 of 447
 - [x] default_ice.png
 - [ ] default_jungletree.png
 - [ ] default_jungletree_top.png
-- [ ] default_junglewood.png
+- [~] default_junglewood.png
 - [x] default_mese_block.png
 - [x] default_mineral_coal.png
 - [x] default_mineral_copper.png
@@ -100,9 +106,9 @@ Done: 56 of 447
 - [ ] default_obsidian_block.png
 - [ ] default_obsidian_brick.png
 - [x] default_permafrost.png
-- [ ] default_pine_tree.png
-- [ ] default_pine_tree_top.png
-- [ ] default_pine_wood.png
+- [x] default_pine_tree.png
+- [x] default_pine_tree_top.png
+- [x] default_pine_wood.png
 - [x] default_rainforest_litter.png
 - [x] default_rainforest_litter_side.png
 - [x] default_sand.png
@@ -122,9 +128,9 @@ Done: 56 of 447
 - [x] default_stones.png
 - [x] default_stones_side.png
 - [x] default_tin_block.png
-- [ ] default_tree.png
-- [ ] default_tree_top.png
-- [ ] default_wood.png
+- [x] default_tree.png
+- [x] default_tree_top.png
+- [x] default_wood.png
 
 ### farming
 
@@ -135,6 +141,49 @@ Done: 56 of 447
 - [ ] farming_soil_wet.png
 - [ ] farming_soil_wet_side.png
 - [ ] farming_straw.png
+
+### moretrees
+
+- [ ] moretrees_apple_tree_trunk.png
+- [ ] moretrees_apple_tree_trunk_top.png
+- [ ] moretrees_apple_tree_wood.png
+- [ ] moretrees_beech_trunk.png
+- [ ] moretrees_beech_trunk_top.png
+- [ ] moretrees_beech_wood.png
+- [ ] moretrees_birch_trunk.png
+- [ ] moretrees_birch_trunk_top.png
+- [ ] moretrees_birch_wood.png
+- [ ] moretrees_cedar_trunk.png
+- [ ] moretrees_cedar_trunk_top.png
+- [ ] moretrees_cedar_wood.png
+- [ ] moretrees_date_palm_trunk.png
+- [ ] moretrees_date_palm_trunk_top.png
+- [ ] moretrees_date_palm_wood.png
+- [ ] moretrees_fir_trunk.png
+- [ ] moretrees_fir_trunk_top.png
+- [ ] moretrees_fir_wood.png
+- [ ] moretrees_oak_trunk.png
+- [ ] moretrees_oak_trunk_top.png
+- [ ] moretrees_oak_wood.png
+- [ ] moretrees_palm_trunk.png
+- [ ] moretrees_palm_trunk_top.png
+- [ ] moretrees_palm_wood.png
+- [ ] moretrees_poplar_trunk.png
+- [ ] moretrees_poplar_trunk_top.png
+- [ ] moretrees_poplar_wood.png
+- [ ] moretrees_rubber_tree_trunk.png
+- [ ] moretrees_rubber_tree_trunk_empty.png
+- [ ] moretrees_rubber_tree_trunk_top.png
+- [ ] moretrees_rubber_tree_wood.png
+- [ ] moretrees_sequoia_trunk.png
+- [ ] moretrees_sequoia_trunk_top.png
+- [ ] moretrees_sequoia_wood.png
+- [ ] moretrees_spruce_trunk.png
+- [ ] moretrees_spruce_trunk_top.png
+- [ ] moretrees_spruce_wood.png
+- [ ] moretrees_willow_trunk.png
+- [ ] moretrees_willow_trunk_top.png
+- [ ] moretrees_willow_wood.png
 
 ### tnt
 
@@ -164,7 +213,7 @@ Done: 56 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (0/74)
+## Plants, flowers, crops (redraw) (0/105)
 
 ### butterflies
 
@@ -255,13 +304,47 @@ Done: 56 of 447
 - [ ] flowers_tulip_black.png
 - [ ] flowers_viola.png
 
+### moretrees
+
+- [ ] moretrees_acorn.png
+- [ ] moretrees_apple_tree_sapling.png
+- [ ] moretrees_beech_sapling.png
+- [ ] moretrees_birch_sapling.png
+- [ ] moretrees_cedar_cone.png
+- [ ] moretrees_cedar_sapling.png
+- [ ] moretrees_coconut.png
+- [ ] moretrees_coconut_0.png
+- [ ] moretrees_coconut_1.png
+- [ ] moretrees_coconut_2.png
+- [ ] moretrees_date_palm_sapling.png
+- [ ] moretrees_dates.png
+- [ ] moretrees_dates_f0.png
+- [ ] moretrees_dates_f1.png
+- [ ] moretrees_dates_f2.png
+- [ ] moretrees_dates_f3.png
+- [ ] moretrees_dates_f4.png
+- [ ] moretrees_dates_fn.png
+- [ ] moretrees_dates_m0.png
+- [ ] moretrees_dates_n.png
+- [ ] moretrees_fir_cone.png
+- [ ] moretrees_fir_sapling.png
+- [ ] moretrees_oak_sapling.png
+- [ ] moretrees_palm_sapling.png
+- [ ] moretrees_poplar_sapling.png
+- [ ] moretrees_poplar_small_sapling.png
+- [ ] moretrees_rubber_tree_sapling.png
+- [ ] moretrees_sequoia_sapling.png
+- [ ] moretrees_spruce_cone.png
+- [ ] moretrees_spruce_sapling.png
+- [ ] moretrees_willow_sapling.png
+
 ### vessels
 
 - [ ] vessels_drinking_glass.png
 - [ ] vessels_glass_bottle.png
 - [ ] vessels_steel_bottle.png
 
-## Leaves (0/10)
+## Leaves (0/26)
 
 ### default
 
@@ -275,6 +358,25 @@ Done: 56 of 447
 - [ ] default_leaves.png
 - [ ] default_leaves_simple.png
 - [ ] default_pine_needles.png
+
+### moretrees
+
+- [ ] moretrees_apple_tree_leaves.png
+- [ ] moretrees_beech_leaves.png
+- [ ] moretrees_birch_leaves.png
+- [ ] moretrees_cedar_leaves.png
+- [ ] moretrees_date_palm_leaves.png
+- [ ] moretrees_fir_leaves.png
+- [ ] moretrees_fir_leaves_bright.png
+- [ ] moretrees_jungletree_leaves_red.png
+- [ ] moretrees_jungletree_leaves_yellow.png
+- [ ] moretrees_oak_leaves.png
+- [ ] moretrees_palm_leaves.png
+- [ ] moretrees_poplar_leaves.png
+- [ ] moretrees_rubber_tree_leaves.png
+- [ ] moretrees_sequoia_leaves.png
+- [ ] moretrees_spruce_leaves.png
+- [ ] moretrees_willow_leaves.png
 
 ## Glass and liquids (0/14)
 
@@ -295,7 +397,7 @@ Done: 56 of 447
 - [ ] default_water_flowing_animated.png
 - [ ] default_water_source_animated.png
 
-## Nodeboxes (0/45)
+## Nodeboxes (2/45)
 
 ### beds
 
@@ -315,16 +417,16 @@ Done: 56 of 447
 
 ### default
 
-- [ ] default_fence_acacia_wood.png
-- [ ] default_fence_aspen_wood.png
-- [ ] default_fence_junglewood.png
-- [ ] default_fence_pine_wood.png
-- [ ] default_fence_rail_acacia_wood.png
-- [ ] default_fence_rail_aspen_wood.png
-- [ ] default_fence_rail_junglewood.png
-- [ ] default_fence_rail_pine_wood.png
-- [ ] default_fence_rail_wood.png
-- [ ] default_fence_wood.png
+- [~] default_fence_acacia_wood.png
+- [~] default_fence_aspen_wood.png
+- [~] default_fence_junglewood.png
+- [~] default_fence_pine_wood.png
+- [~] default_fence_rail_acacia_wood.png
+- [~] default_fence_rail_aspen_wood.png
+- [~] default_fence_rail_junglewood.png
+- [~] default_fence_rail_pine_wood.png
+- [x] default_fence_rail_wood.png
+- [x] default_fence_wood.png
 - [ ] default_mese_post_light_side.png
 - [ ] default_mese_post_light_side_dark.png
 - [ ] default_sign_wall_steel.png
@@ -416,7 +518,7 @@ Done: 56 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (0/150)
+## Items, entities, GUI and overlays (0/163)
 
 ### beds
 
@@ -591,6 +693,22 @@ Done: 56 of 447
 ### map
 
 - [ ] map_mapping_kit.png
+
+### moretrees
+
+- [ ] moretrees_acorn_muffin.png
+- [ ] moretrees_acorn_muffin_batter.png
+- [ ] moretrees_cedar_nuts.png
+- [ ] moretrees_coconut_milk.png
+- [ ] moretrees_coconut_milk_inv.png
+- [ ] moretrees_date.png
+- [ ] moretrees_date_nut_bar.png
+- [ ] moretrees_date_nut_batter.png
+- [ ] moretrees_date_nut_cake.png
+- [ ] moretrees_date_nut_snack.png
+- [ ] moretrees_fir_nuts.png
+- [ ] moretrees_raw_coconut.png
+- [ ] moretrees_spruce_nuts.png
 
 ### mtg_craftguide
 
