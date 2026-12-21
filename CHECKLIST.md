@@ -16,12 +16,12 @@ Last updated 2026-12-21.
 - Scope: the only other-mod nodes in this pack are those `moreores` ones and brass. Further mod support goes in separate extension texture packs.
 - Metal block colours: steel is neutral grey (`tools/metal_blocks/v4/`). Cool blue (option A in `tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Overrides are per node: nodes sharing a done texture still show the old one until added to override.txt.
-- Still on the old dirt: the other dirt_with_* nodes (footsteps, litter).
+- Still on the old dirt: the other dirt_with_* nodes (footsteps).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 46 of 447
+Done: 55 of 447
 
-## Full blocks (world-align candidates) (46/123)
+## Full blocks (world-align candidates) (55/123)
 
 ### bones
 
@@ -52,8 +52,8 @@ Done: 46 of 447
 - [ ] default_cloud.png
 - [x] default_coal_block.png
 - [x] default_cobble.png
-- [ ] default_coniferous_litter.png
-- [ ] default_coniferous_litter_side.png
+- [x] default_coniferous_litter.png
+- [x] default_coniferous_litter_side.png
 - [x] default_copper_block.png
 - [ ] default_coral_brown.png
 - [ ] default_coral_orange.png
@@ -93,18 +93,18 @@ Done: 46 of 447
 - [x] default_mineral_iron.png
 - [x] default_mineral_mese.png
 - [x] default_mineral_tin.png
-- [ ] default_moss.png
-- [ ] default_moss_side.png
+- [x] default_moss.png
+- [x] default_moss_side.png
 - [x] default_mossycobble.png
 - [ ] default_obsidian.png
 - [ ] default_obsidian_block.png
 - [ ] default_obsidian_brick.png
-- [ ] default_permafrost.png
+- [x] default_permafrost.png
 - [ ] default_pine_tree.png
 - [ ] default_pine_tree_top.png
 - [ ] default_pine_wood.png
-- [ ] default_rainforest_litter.png
-- [ ] default_rainforest_litter_side.png
+- [x] default_rainforest_litter.png
+- [x] default_rainforest_litter_side.png
 - [x] default_sand.png
 - [x] default_sandstone.png
 - [x] default_sandstone_block.png
@@ -119,8 +119,8 @@ Done: 46 of 447
 - [x] default_stone.png
 - [x] default_stone_block.png
 - [x] default_stone_brick.png
-- [ ] default_stones.png
-- [ ] default_stones_side.png
+- [x] default_stones.png
+- [x] default_stones_side.png
 - [x] default_tin_block.png
 - [ ] default_tree.png
 - [ ] default_tree_top.png
