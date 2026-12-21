@@ -19,9 +19,9 @@ Last updated 2026-12-21.
 - Still on the old dirt: the other dirt_with_* nodes (footsteps).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 55 of 447
+Done: 56 of 447
 
-## Full blocks (world-align candidates) (55/123)
+## Full blocks (world-align candidates) (56/123)
 
 ### bones
 
@@ -81,7 +81,7 @@ Done: 55 of 447
 - [x] default_grass.png
 - [x] default_grass_side.png
 - [x] default_gravel.png
-- [ ] default_ice.png
+- [x] default_ice.png
 - [ ] default_jungletree.png
 - [ ] default_jungletree_top.png
 - [ ] default_junglewood.png
