@@ -7,7 +7,8 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 Last updated 2026-12-21.
 
 - Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
-- Ores (stone_with_*) are stale: they still use the old baked images on the old stone look. Plan: own 256x256 overlays `mtgwa_mineral_<ore>.png`, composed in override.txt (untested); do not override `default_mineral_*` globally.
+- Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`tools/ores/v1/`, recolors in `tools/ores/v2/`), mese and diamond generated (`tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
+- Later: cover extra-material mods once the base ores are done (ore/lump/ingot/block textures in the same style): `moreores` (silver, mithril), and check `magic_materials` and `basic_materials` too. Reuse the ore overlay approach; Strata also has silver, quartz, etc. overlays.
 - Not started: clay brick, obsidian & obsidian brick/block, metal blocks (will need their own block overlay/style separate from the stone/sandstone `mtgwa_block_overlay.png`), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
 
 ## Notes
@@ -16,9 +17,9 @@ Last updated 2026-12-21.
 - Still on the old dirt: the other dirt_with_* nodes (footsteps, litter).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 29 of 447
+Done: 38 of 447
 
-## Full blocks (world-align candidates) (29/123)
+## Full blocks (world-align candidates) (38/123)
 
 ### bones
 
@@ -63,7 +64,7 @@ Done: 29 of 447
 - [x] default_desert_stone.png
 - [x] default_desert_stone_block.png
 - [x] default_desert_stone_brick.png
-- [ ] default_diamond_block.png
+- [x] default_diamond_block.png
 - [x] default_dirt.png
 - [x] default_dry_dirt.png
 - [x] default_dry_grass.png
@@ -82,14 +83,14 @@ Done: 29 of 447
 - [ ] default_jungletree.png
 - [ ] default_jungletree_top.png
 - [ ] default_junglewood.png
-- [ ] default_mese_block.png
-- [ ] default_mineral_coal.png
-- [ ] default_mineral_copper.png
-- [ ] default_mineral_diamond.png
-- [ ] default_mineral_gold.png
-- [ ] default_mineral_iron.png
-- [ ] default_mineral_mese.png
-- [ ] default_mineral_tin.png
+- [x] default_mese_block.png
+- [x] default_mineral_coal.png
+- [x] default_mineral_copper.png
+- [x] default_mineral_diamond.png
+- [x] default_mineral_gold.png
+- [x] default_mineral_iron.png
+- [x] default_mineral_mese.png
+- [x] default_mineral_tin.png
 - [ ] default_moss.png
 - [ ] default_moss_side.png
 - [x] default_mossycobble.png
