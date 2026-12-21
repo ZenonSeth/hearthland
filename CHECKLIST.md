@@ -6,9 +6,9 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 
 Last updated 2026-12-21.
 
-- Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top).
+- Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
 - Ores (stone_with_*) are stale: they still use the old baked images on the old stone look. Plan: own 256x256 overlays `mtgwa_mineral_<ore>.png`, composed in override.txt (untested); do not override `default_mineral_*` globally.
-- Not started: bricks and blocks (own mortar and bevel overlays), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
+- Not started: clay brick, obsidian & obsidian brick/block, metal blocks (will need their own block overlay/style separate from the stone/sandstone `mtgwa_block_overlay.png`), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
 
 ## Notes
 
@@ -16,9 +16,9 @@ Last updated 2026-12-21.
 - Still on the old dirt: the other dirt_with_* nodes (footsteps, litter).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 19 of 447
+Done: 29 of 447
 
-## Full blocks (world-align candidates) (19/123)
+## Full blocks (world-align candidates) (29/123)
 
 ### bones
 
@@ -58,11 +58,11 @@ Done: 19 of 447
 - [x] default_desert_cobble.png
 - [x] default_desert_sand.png
 - [x] default_desert_sandstone.png
-- [ ] default_desert_sandstone_block.png
-- [ ] default_desert_sandstone_brick.png
+- [x] default_desert_sandstone_block.png
+- [x] default_desert_sandstone_brick.png
 - [x] default_desert_stone.png
-- [ ] default_desert_stone_block.png
-- [ ] default_desert_stone_brick.png
+- [x] default_desert_stone_block.png
+- [x] default_desert_stone_brick.png
 - [ ] default_diamond_block.png
 - [x] default_dirt.png
 - [x] default_dry_dirt.png
@@ -104,18 +104,18 @@ Done: 19 of 447
 - [ ] default_rainforest_litter_side.png
 - [x] default_sand.png
 - [x] default_sandstone.png
-- [ ] default_sandstone_block.png
-- [ ] default_sandstone_brick.png
+- [x] default_sandstone_block.png
+- [x] default_sandstone_brick.png
 - [x] default_silver_sand.png
 - [x] default_silver_sandstone.png
-- [ ] default_silver_sandstone_block.png
-- [ ] default_silver_sandstone_brick.png
+- [x] default_silver_sandstone_block.png
+- [x] default_silver_sandstone_brick.png
 - [x] default_snow.png
 - [x] default_snow_side.png
 - [ ] default_steel_block.png
 - [x] default_stone.png
-- [ ] default_stone_block.png
-- [ ] default_stone_brick.png
+- [x] default_stone_block.png
+- [x] default_stone_brick.png
 - [ ] default_stones.png
 - [ ] default_stones_side.png
 - [ ] default_tin_block.png
