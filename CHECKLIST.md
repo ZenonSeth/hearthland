@@ -16,7 +16,7 @@ Last updated 2026-12-22.
 - Idea: other patterns for the full plank nodes.
 - `.tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `.tools/planks/v7/gen.py` `v12/gen.py`, `v9/gen.py` and `v10/gen.py` after it to keep the pine, jungle and three-board aspen and apple textures.
 - Wood and steel doors with their inventory icons are done and liked (`.tools/door/v4/`, `steel_v2/`, `items_v1/`). The door model mirrors both faces, so door textures are painted flipped.
-- Leaves are done: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v3/gen.py A wire` with separate canopy sides from `.tools/leaves/acacia_sides_v1/gen.py wire`, not confirmed yet). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
+- Leaves are done and liked: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v3/gen.py A wire` with separate canopy sides from `.tools/leaves/acacia_sides_v1/gen.py wire`). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`.tools/ores/v1/`, recolors in `.tools/ores/v2/`), mese and diamond generated (`.tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
 - Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`.tools/metal_blocks/`, `.tools/crystal_blocks/`, `.tools/coal_block/`), and the mese lamp (`.tools/meselamp/`).
 - Chest and locked chest are done and liked: plank panels in a darker wood frame (`.tools/chest/v1/gen.py A`; it also writes the chest lines in override.txt).
@@ -33,8 +33,10 @@ Last updated 2026-12-22.
 - Papyrus, kelp and all six corals (`.tools/water_plants/v1/gen.py wire`) are done and liked.
 - Cactus and its seedling (`.tools/cactus/v2/gen.py wire`) are done and liked.
 - Apple, butterflies and firefly, with icons (`.tools/critters/v1/gen.py wire`) are done and liked.
+- Glass, drinking glass, steel and firefly bottles, with their inventory icons (`.tools/vessels/v1/gen.py wire`), are done and liked.
+- Obsidian, obsidian brick and block (baked, lit in the obsidian palette), clay brick (two courses per node, own top and bottom, left and right faces one course out of step so corners interlock) and its item, with stairs and slabs (`.tools/obsidian_brick/v2/gen.py wire`), are done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
-- Not started: bones, bookshelf, clay brick, obsidian (block and brick), cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
+- Not started: bones, bookshelf, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -45,9 +47,9 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 197 of 447
+Done: 208 of 447
 
-## Full blocks (world-align candidates) (92/123)
+## Full blocks (world-align candidates) (96/123)
 
 ### bones
 
@@ -66,7 +68,7 @@ Done: 197 of 447
 - [x] default_aspen_tree_top.png
 - [x] default_aspen_wood.png
 - [ ] default_bookshelf.png
-- [ ] default_brick.png
+- [x] default_brick.png
 - [x] default_bronze_block.png
 - [x] default_cactus_side.png
 - [x] default_cactus_top.png
@@ -122,9 +124,9 @@ Done: 197 of 447
 - [x] default_moss.png
 - [x] default_moss_side.png
 - [x] default_mossycobble.png
-- [ ] default_obsidian.png
-- [ ] default_obsidian_block.png
-- [ ] default_obsidian_brick.png
+- [x] default_obsidian.png
+- [x] default_obsidian_block.png
+- [x] default_obsidian_brick.png
 - [x] default_permafrost.png
 - [x] default_pine_tree.png
 - [x] default_pine_tree_top.png
@@ -190,7 +192,7 @@ Done: 197 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (70/74)
+## Plants, flowers, crops (redraw) (74/74)
 
 ### butterflies
 
@@ -265,7 +267,7 @@ Done: 197 of 447
 
 ### fireflies
 
-- [ ] fireflies_bottle_animated.png
+- [x] fireflies_bottle_animated.png
 - [x] fireflies_firefly_animated.png
 
 ### flowers
@@ -283,9 +285,9 @@ Done: 197 of 447
 
 ### vessels
 
-- [ ] vessels_drinking_glass.png
-- [ ] vessels_glass_bottle.png
-- [ ] vessels_steel_bottle.png
+- [x] vessels_drinking_glass.png
+- [x] vessels_glass_bottle.png
+- [x] vessels_steel_bottle.png
 
 ## Leaves (10/10)
 
@@ -442,7 +444,7 @@ Done: 197 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (7/150)
+## Items, entities, GUI and overlays (10/150)
 
 ### beds
 
@@ -495,7 +497,7 @@ Done: 197 of 447
 - [ ] default_book_written.png
 - [ ] default_bookshelf_slot.png
 - [ ] default_bronze_ingot.png
-- [ ] default_clay_brick.png
+- [x] default_clay_brick.png
 - [ ] default_clay_lump.png
 - [ ] default_coal_lump.png
 - [ ] default_copper_ingot.png
@@ -605,7 +607,7 @@ Done: 197 of 447
 
 ### fireflies
 
-- [ ] fireflies_bottle.png
+- [x] fireflies_bottle.png
 - [ ] fireflies_bugnet.png
 - [x] fireflies_firefly.png
 
@@ -652,7 +654,7 @@ Done: 197 of 447
 
 ### vessels
 
-- [ ] vessels_drinking_glass_inv.png
+- [x] vessels_drinking_glass_inv.png
 - [ ] vessels_glass_fragments.png
 - [ ] vessels_shelf_slot.png
 
