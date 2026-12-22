@@ -4,7 +4,7 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 
 ## Status
 
-Last updated 2026-12-21.
+Last updated 2026-12-22.
 
 - Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
 - Trees: apple bark and cut top (`tools/trees/v3/`) and apple planks with stairs and slabs (`tools/planks/v10/`, three boards per 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
@@ -15,8 +15,10 @@ Last updated 2026-12-21.
 - Acacia bark and top done (`tools/trees/acacia_v2/`, variant A; top rim recoloured in `acacia_top.png`); acacia planks and fences done too.
 - Idea: other patterns for the full plank nodes.
 - `tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `tools/planks/v7/gen.py` `v12/gen.py`, `v9/gen.py` and `v10/gen.py` after it to keep the pine, jungle and three-board aspen and apple textures.
+- Wood and steel doors with their inventory icons are done and liked (`tools/door/v4/`, `steel_v2/`, `items_v1/`). The door model mirrors both faces, so door textures are painted flipped.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`tools/ores/v1/`, recolors in `tools/ores/v2/`), mese and diamond generated (`tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
-- Not started: clay brick, obsidian & obsidian brick/block, metal blocks (will need their own block overlay/style separate from the stone/sandstone `mtgwa_block_overlay.png`), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
+- Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`tools/metal_blocks/`, `tools/crystal_blocks/`, `tools/coal_block/`), and the mese lamp (`tools/meselamp/`).
+- Not started: bones, chest, furnace, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (farming, wool, moretrees etc.), plants, leaves, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -24,10 +26,10 @@ Last updated 2026-12-21.
 - Scope: other mods covered are `moretrees` (all of it), those `moreores` ones and brass. Further mod support goes in separate extension texture packs.
 - Metal block colours: steel is neutral grey (`tools/metal_blocks/v4/`). Cool blue (option A in `tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Overrides are per node: nodes sharing a done texture still show the old one until added to override.txt.
-- Still on the old dirt: the other dirt_with_* nodes (footsteps).
+- Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 81 of 547
+Done: 86 of 547
 
 ## Full blocks (world-align candidates) (71/163)
 
@@ -380,7 +382,7 @@ Done: 81 of 547
 - [ ] moretrees_spruce_leaves.png
 - [ ] moretrees_willow_leaves.png
 
-## Glass and liquids (0/14)
+## Glass and liquids (1/14)
 
 ### default
 
@@ -389,7 +391,7 @@ Done: 81 of 547
 - [ ] default_lava.png
 - [ ] default_lava_flowing_animated.png
 - [ ] default_lava_source_animated.png
-- [ ] default_meselamp.png
+- [x] default_meselamp.png
 - [ ] default_obsidian_glass.png
 - [ ] default_obsidian_glass_detail.png
 - [ ] default_river_water.png
@@ -502,7 +504,7 @@ Done: 81 of 547
 - [ ] tnt_gunpowder_straight.png
 - [ ] tnt_gunpowder_t_junction.png
 
-## Mesh and other node models (0/7)
+## Mesh and other node models (2/7)
 
 ### default
 
@@ -513,14 +515,14 @@ Done: 81 of 547
 
 - [ ] doors_door_glass.png
 - [ ] doors_door_obsidian_glass.png
-- [ ] doors_door_steel.png
-- [~] doors_door_wood.png
+- [x] doors_door_steel.png
+- [x] doors_door_wood.png
 
 ### xpanes
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (0/163)
+## Items, entities, GUI and overlays (2/163)
 
 ### beds
 
@@ -641,8 +643,8 @@ Done: 81 of 547
 - [ ] doors_hidden_segment.png
 - [ ] doors_item_glass.png
 - [ ] doors_item_obsidian_glass.png
-- [ ] doors_item_steel.png
-- [ ] doors_item_wood.png
+- [x] doors_item_steel.png
+- [x] doors_item_wood.png
 
 ### dye
 
