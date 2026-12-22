@@ -44,8 +44,8 @@ Last updated 2026-12-22.
 - Other mods (not counted below): `moreores:silver_block` is done (`.tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`.tools/metal_blocks/v12/`), silver and mithril ores are done (`.tools/ores/v5/`), `basic_materials:brass_block` is done (`.tools/metal_blocks/v13/`).
 - Scope: other mods covered are those `moreores` ones and brass. Further mod support goes in separate texture packs.
 - Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
-- Overrides are per node: nodes sharing a done texture still show the old one until added to override.txt.
-- Still on the old textures: `default:dirt_with_grass_footsteps`.
+- Every finished texture also exists under its original name as a 32x32 fallback, for nodes and mods not in override.txt (`.tools/fallbacks/v1/gen.py wire`; rerun it after changing a base texture, and add new world-aligned textures to it).
+- `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
 Done: 212 of 447
