@@ -235,3 +235,12 @@ default:aspen_tree sides mtgwa_aspen_tree.png
 default:aspen_tree top,bottom mtgwa_aspen_tree_top.png
 default:acacia_tree sides mtgwa_acacia_tree.png
 default:acacia_tree top,bottom mtgwa_acacia_tree_top.png
+# leaves begin (tools/leaves/v1/gen.py)
+default:leaves all,align_world=8 mtgwa_leaves.png
+default:jungleleaves all,align_world=8 mtgwa_jungle_leaves.png
+default:acacia_leaves all,align_world=8 mtgwa_acacia_leaves.png
+default:aspen_leaves all,align_world=8 mtgwa_aspen_leaves.png
+default:aspen_leaves special1 default_aspen_leaves.png
+default:pine_needles all,align_world=8 mtgwa_pine_needles.png
+default:pine_needles special1 default_pine_needles.png
+# leaves end
