@@ -36,8 +36,10 @@ Last updated 2026-12-22.
 - Glass, drinking glass, steel and firefly bottles, with their inventory icons (`.tools/vessels/v1/gen.py wire`), are done and liked.
 - Obsidian, obsidian brick and block (baked, lit in the obsidian palette), clay brick (two courses per node, own top and bottom, left and right faces one course out of step so corners interlock) and its item, with stairs and slabs (`.tools/obsidian_brick/v2/gen.py wire`), are done and liked.
 - Bookshelf and vessels shelf, with their empty slot icons (`.tools/shelves/v1/gen.py wire`, which also puts the apple planks on their other faces), are done and liked.
+- Glass and obsidian glass: nodes, stairs and slabs, pane edges, doors and door icons (`.tools/glass/v1/gen.py wire`), done and liked.
+- Wool, all 15 colours: fine knit in natural dye colours (`.tools/wool/v2/gen.py wire`), done and liked. `.tools/wool/v1` holds the other weaves.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
-- Not started: bones, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
+- Not started: bones, cloud, the other full blocks still unticked below (wool etc.), liquids, the remaining nodeboxes, rails/signs/torches, the steel bar door, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -48,9 +50,9 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 212 of 447
+Done: 243 of 447
 
-## Full blocks (world-align candidates) (98/123)
+## Full blocks (world-align candidates) (113/123)
 
 ### bones
 
@@ -177,21 +179,21 @@ Done: 212 of 447
 
 ### wool
 
-- [ ] wool_black.png
-- [ ] wool_blue.png
-- [ ] wool_brown.png
-- [ ] wool_cyan.png
-- [ ] wool_dark_green.png
-- [ ] wool_dark_grey.png
-- [ ] wool_green.png
-- [ ] wool_grey.png
-- [ ] wool_magenta.png
-- [ ] wool_orange.png
-- [ ] wool_pink.png
-- [ ] wool_red.png
-- [ ] wool_violet.png
-- [ ] wool_white.png
-- [ ] wool_yellow.png
+- [x] wool_black.png
+- [x] wool_blue.png
+- [x] wool_brown.png
+- [x] wool_cyan.png
+- [x] wool_dark_green.png
+- [x] wool_dark_grey.png
+- [x] wool_green.png
+- [x] wool_grey.png
+- [x] wool_magenta.png
+- [x] wool_orange.png
+- [x] wool_pink.png
+- [x] wool_red.png
+- [x] wool_violet.png
+- [x] wool_white.png
+- [x] wool_yellow.png
 
 ## Plants, flowers, crops (redraw) (74/74)
 
@@ -305,18 +307,18 @@ Done: 212 of 447
 - [x] default_leaves_simple.png
 - [x] default_pine_needles.png
 
-## Glass and liquids (1/14)
+## Glass and liquids (5/14)
 
 ### default
 
-- [ ] default_glass.png
-- [ ] default_glass_detail.png
+- [x] default_glass.png
+- [x] default_glass_detail.png
 - [ ] default_lava.png
 - [ ] default_lava_flowing_animated.png
 - [ ] default_lava_source_animated.png
 - [x] default_meselamp.png
-- [ ] default_obsidian_glass.png
-- [ ] default_obsidian_glass_detail.png
+- [x] default_obsidian_glass.png
+- [x] default_obsidian_glass_detail.png
 - [ ] default_river_water.png
 - [ ] default_river_water_flowing_animated.png
 - [ ] default_river_water_source_animated.png
@@ -324,7 +326,7 @@ Done: 212 of 447
 - [ ] default_water_flowing_animated.png
 - [ ] default_water_source_animated.png
 
-## Nodeboxes (12/45)
+## Nodeboxes (20/45)
 
 ### beds
 
@@ -373,19 +375,19 @@ Done: 212 of 447
 
 ### stairs
 
-- [ ] stairs_glass_outer_stairside.png
-- [ ] stairs_glass_split.png
-- [ ] stairs_glass_stairside.png
-- [ ] stairs_obsidian_glass_outer_stairside.png
-- [ ] stairs_obsidian_glass_split.png
-- [ ] stairs_obsidian_glass_stairside.png
+- [x] stairs_glass_outer_stairside.png
+- [x] stairs_glass_split.png
+- [x] stairs_glass_stairside.png
+- [x] stairs_obsidian_glass_outer_stairside.png
+- [x] stairs_obsidian_glass_split.png
+- [x] stairs_obsidian_glass_stairside.png
 
 ### xpanes
 
 - [ ] xpanes_bar.png
 - [ ] xpanes_bar_top.png
-- [ ] xpanes_edge.png
-- [ ] xpanes_edge_obsidian.png
+- [x] xpanes_edge.png
+- [x] xpanes_edge_obsidian.png
 - [ ] xpanes_trapdoor_steel_bar.png
 - [ ] xpanes_trapdoor_steel_bar_side.png
 
@@ -427,7 +429,7 @@ Done: 212 of 447
 - [ ] tnt_gunpowder_straight.png
 - [ ] tnt_gunpowder_t_junction.png
 
-## Mesh and other node models (3/7)
+## Mesh and other node models (5/7)
 
 ### default
 
@@ -436,8 +438,8 @@ Done: 212 of 447
 
 ### doors
 
-- [ ] doors_door_glass.png
-- [ ] doors_door_obsidian_glass.png
+- [x] doors_door_glass.png
+- [x] doors_door_obsidian_glass.png
 - [x] doors_door_steel.png
 - [x] doors_door_wood.png
 
@@ -445,7 +447,7 @@ Done: 212 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (12/150)
+## Items, entities, GUI and overlays (14/150)
 
 ### beds
 
@@ -564,8 +566,8 @@ Done: 212 of 447
 ### doors
 
 - [ ] doors_hidden_segment.png
-- [ ] doors_item_glass.png
-- [ ] doors_item_obsidian_glass.png
+- [x] doors_item_glass.png
+- [x] doors_item_obsidian_glass.png
 - [x] doors_item_steel.png
 - [x] doors_item_wood.png
 
