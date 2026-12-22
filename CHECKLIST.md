@@ -19,7 +19,10 @@ Last updated 2026-12-22.
 - Leaves are done: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v2/gen.py`). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`.tools/ores/v1/`, recolors in `.tools/ores/v2/`), mese and diamond generated (`.tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
 - Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`.tools/metal_blocks/`, `.tools/crystal_blocks/`, `.tools/coal_block/`), and the mese lamp (`.tools/meselamp/`).
-- Not started: bones, chest, furnace, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (farming, wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
+- Chest and locked chest are done and liked: plank panels in a darker wood frame (`.tools/chest/v1/gen.py A`; it also writes the chest lines in override.txt).
+- Furnace is done and liked: dressed stone with an arched mouth, 12 frame fire when lit (`.tools/furnace/v1/gen.py wire`, which also writes the furnace lines in override.txt).
+- Fire is done and liked: the furnace flames on transparency, 12 frame loop (`.tools/fire/v1/gen.py wire`).
+- Not started: bones, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (farming, wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -30,9 +33,9 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 96 of 447
+Done: 108 of 447
 
-## Full blocks (world-align candidates) (71/123)
+## Full blocks (world-align candidates) (80/123)
 
 ### bones
 
@@ -55,10 +58,10 @@ Done: 96 of 447
 - [x] default_bronze_block.png
 - [ ] default_cactus_side.png
 - [ ] default_cactus_top.png
-- [ ] default_chest_front.png
-- [ ] default_chest_lock.png
-- [ ] default_chest_side.png
-- [ ] default_chest_top.png
+- [x] default_chest_front.png
+- [x] default_chest_lock.png
+- [x] default_chest_side.png
+- [x] default_chest_top.png
 - [x] default_clay.png
 - [ ] default_cloud.png
 - [x] default_coal_block.png
@@ -83,11 +86,11 @@ Done: 96 of 447
 - [x] default_dry_grass.png
 - [x] default_dry_grass_side.png
 - [ ] default_footprint.png
-- [ ] default_furnace_bottom.png
-- [ ] default_furnace_front.png
-- [ ] default_furnace_front_active.png
-- [ ] default_furnace_side.png
-- [ ] default_furnace_top.png
+- [x] default_furnace_bottom.png
+- [x] default_furnace_front.png
+- [x] default_furnace_front_active.png
+- [x] default_furnace_side.png
+- [x] default_furnace_top.png
 - [x] default_gold_block.png
 - [x] default_grass.png
 - [x] default_grass_side.png
@@ -175,7 +178,7 @@ Done: 96 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (0/74)
+## Plants, flowers, crops (redraw) (1/74)
 
 ### butterflies
 
@@ -246,7 +249,7 @@ Done: 96 of 447
 
 ### fire
 
-- [ ] fire_basic_flame_animated.png
+- [x] fire_basic_flame_animated.png
 
 ### fireflies
 
@@ -409,11 +412,11 @@ Done: 96 of 447
 - [ ] tnt_gunpowder_straight.png
 - [ ] tnt_gunpowder_t_junction.png
 
-## Mesh and other node models (2/7)
+## Mesh and other node models (3/7)
 
 ### default
 
-- [ ] default_chest_inside.png
+- [x] default_chest_inside.png
 - [ ] default_torch_on_floor_animated.png
 
 ### doors
@@ -427,7 +430,7 @@ Done: 96 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (2/150)
+## Items, entities, GUI and overlays (3/150)
 
 ### beds
 
@@ -585,7 +588,7 @@ Done: 96 of 447
 
 ### fire
 
-- [ ] fire_basic_flame.png
+- [x] fire_basic_flame.png
 - [ ] fire_flint_steel.png
 
 ### fireflies
