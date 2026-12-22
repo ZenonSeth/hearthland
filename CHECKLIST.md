@@ -35,14 +35,14 @@ Last updated 2026-12-22.
 - Apple, butterflies and firefly, with icons (`.tools/critters/v1/gen.py wire`) are done and liked.
 - Glass, drinking glass, steel and firefly bottles, with their inventory icons (`.tools/vessels/v1/gen.py wire`), are done and liked.
 - Obsidian, obsidian brick and block (baked, lit in the obsidian palette), clay brick (two courses per node, own top and bottom, left and right faces one course out of step so corners interlock) and its item, with stairs and slabs (`.tools/obsidian_brick/v2/gen.py wire`), are done and liked.
-- Bookshelf and vessels shelf, with their empty slot icons (`.tools/shelves/v1/gen.py wire`, which also puts the apple planks on their other faces), are done, not confirmed yet.
+- Bookshelf and vessels shelf, with their empty slot icons (`.tools/shelves/v1/gen.py wire`, which also puts the apple planks on their other faces), are done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
 - Not started: bones, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
 - Other mods (not counted below): `moreores:silver_block` is done (`.tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`.tools/metal_blocks/v12/`), silver and mithril ores are done (`.tools/ores/v5/`), `basic_materials:brass_block` is done (`.tools/metal_blocks/v13/`).
-- Scope: other mods covered are those `moreores` ones and brass. Further mod support goes in separate texture packs.
+- Scope: other mods covered are those `moreores` ones and brass. Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
 - Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Every finished texture also exists under its original name as a 32x32 fallback, for nodes and mods not in override.txt (`.tools/fallbacks/v1/gen.py wire`; rerun it after changing a base texture, and add new world-aligned textures to it).
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
@@ -666,3 +666,4 @@ Done: 212 of 447
 ## Later
 
 - [ ] Popular modpacks (not picked yet)
+- [ ] Before publishing, once all textures are final: run optipng (lossless) and/or pngquant (lossy, check the results by eye) on everything in `textures/`. Do it last, since rerunning any `.tools` script writes unoptimised files again.
