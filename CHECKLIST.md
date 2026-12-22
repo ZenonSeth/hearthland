@@ -39,8 +39,10 @@ Last updated 2026-12-22.
 - Glass and obsidian glass: nodes, stairs and slabs, pane edges, doors and door icons (`.tools/glass/v1/gen.py wire`), done and liked.
 - Wool, all 15 colours: fine knit in natural dye colours (`.tools/wool/v2/gen.py wire`), done and liked. `.tools/wool/v1` holds the other weaves.
 - Simple and fancy bed with their icons: wool red and white cloth, apple fence wood (`.tools/beds/v3/gen.py wire`), done and liked.
+- Water and river water, still and flowing (`.tools/water/v3/gen.py wire`, generated gentle waves; `v1` glints and `v2` old-project normal maps also have a `wire` option for comparing), done and liked. Test with reflections on and off; reflections need waving water and dynamic shadows on, and halve the texture colour.
+- Lava, still and flowing (`.tools/lava/v3/gen.py wire`, hard crust plates that drift, merge and split; `v2` has still plates in three crust amounts), done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
-- Not started: bones, cloud, the other full blocks still unticked below (wool etc.), liquids, the remaining nodeboxes, rails/signs/torches, the steel bar door, and items/entities/GUI apart from the two door icons.
+- Not started: bones, cloud, the other full blocks still unticked below, the remaining nodeboxes, rails/signs/torches, the steel bar door, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -51,7 +53,7 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 258 of 447
+Done: 267 of 447
 
 ## Full blocks (world-align candidates) (113/123)
 
@@ -308,24 +310,24 @@ Done: 258 of 447
 - [x] default_leaves_simple.png
 - [x] default_pine_needles.png
 
-## Glass and liquids (5/14)
+## Glass and liquids (14/14)
 
 ### default
 
 - [x] default_glass.png
 - [x] default_glass_detail.png
-- [ ] default_lava.png
-- [ ] default_lava_flowing_animated.png
-- [ ] default_lava_source_animated.png
+- [x] default_lava.png
+- [x] default_lava_flowing_animated.png
+- [x] default_lava_source_animated.png
 - [x] default_meselamp.png
 - [x] default_obsidian_glass.png
 - [x] default_obsidian_glass_detail.png
-- [ ] default_river_water.png
-- [ ] default_river_water_flowing_animated.png
-- [ ] default_river_water_source_animated.png
-- [ ] default_water.png
-- [ ] default_water_flowing_animated.png
-- [ ] default_water_source_animated.png
+- [x] default_river_water.png
+- [x] default_river_water_flowing_animated.png
+- [x] default_river_water_source_animated.png
+- [x] default_water.png
+- [x] default_water_flowing_animated.png
+- [x] default_water_source_animated.png
 
 ## Nodeboxes (33/45)
 
