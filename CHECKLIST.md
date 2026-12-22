@@ -22,9 +22,13 @@ Last updated 2026-12-22.
 - Chest and locked chest are done and liked: plank panels in a darker wood frame (`.tools/chest/v1/gen.py A`; it also writes the chest lines in override.txt).
 - Furnace is done and liked: dressed stone with an arched mouth, 12 frame fire when lit (`.tools/furnace/v1/gen.py wire`, which also writes the furnace lines in override.txt).
 - Fire is done and liked: the furnace flames on transparency, 12 frame loop (`.tools/fire/v1/gen.py wire`).
-- Green and dry grass tufts are done and liked: thin blades, dark base, a slightly different tip tint per height (`.tools/grasses/v5_tints/gen.py wire`). Jungle grass is done and liked too: 54x54 to match its 1.69 visual scale, loose muted leaves (`jungle_v2/gen.py wire`). Marram grass (`v4_dry_marram/`, whose `wire` also overwrites the dry grass) is wired in, not confirmed yet.
+- Green and dry grass tufts are done and liked: thin blades, dark base, a slightly different tip tint per height (`.tools/grasses/v5_tints/gen.py wire`). Jungle grass is done and liked too: 54x54 to match its 1.69 visual scale, loose muted leaves (`jungle_v2/gen.py wire`). Marram grass (`v4_dry_marram/`, whose `wire` also overwrites the dry grass) is done and liked.
 - Farming soils and straw are done and liked: `mtgwa_furrows*` and `mtgwa_wet_side` overlays on the three grounds, straw world-aligned with stairs and slabs (`.tools/farming/soil_v1/gen.py wire`, which also rewrites the farming block in override.txt).
 - Farming crops and seeds are done and liked (`.tools/farming/crops_v1/gen.py wire`): cotton flowers at stage 7, only wheat 8 is gold.
+- Ferns and dry shrub (`.tools/ferns_shrub/v1/gen.py wire`) are done and liked.
+- Flowers and mushrooms (`.tools/flowers/v1/gen.py wire`) are done and liked.
+- Water lily (`.tools/waterlily/v2/gen.py wire`) is done and liked.
+- Bush stems (`.tools/bush_stems/v1/gen.py wire`) are done and liked.
 - Not started: bones, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
@@ -36,7 +40,7 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 145 of 447
+Done: 167 of 447
 
 ## Full blocks (world-align candidates) (87/123)
 
@@ -181,7 +185,7 @@ Done: 145 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (29/74)
+## Plants, flowers, crops (redraw) (49/74)
 
 ### butterflies
 
@@ -192,13 +196,13 @@ Done: 145 of 447
 ### default
 
 - [ ] default_acacia_bush_sapling.png
-- [ ] default_acacia_bush_stem.png
+- [x] default_acacia_bush_stem.png
 - [ ] default_acacia_sapling.png
 - [ ] default_apple.png
 - [ ] default_aspen_sapling.png
 - [ ] default_blueberry_bush_sapling.png
 - [ ] default_bush_sapling.png
-- [ ] default_bush_stem.png
+- [x] default_bush_stem.png
 - [ ] default_coral_cyan.png
 - [ ] default_coral_green.png
 - [ ] default_coral_pink.png
@@ -207,11 +211,11 @@ Done: 145 of 447
 - [x] default_dry_grass_3.png
 - [x] default_dry_grass_4.png
 - [x] default_dry_grass_5.png
-- [ ] default_dry_shrub.png
+- [x] default_dry_shrub.png
 - [ ] default_emergent_jungle_sapling.png
-- [ ] default_fern_1.png
-- [ ] default_fern_2.png
-- [ ] default_fern_3.png
+- [x] default_fern_1.png
+- [x] default_fern_2.png
+- [x] default_fern_3.png
 - [x] default_grass_1.png
 - [x] default_grass_2.png
 - [x] default_grass_3.png
@@ -221,12 +225,12 @@ Done: 145 of 447
 - [ ] default_junglesapling.png
 - [ ] default_kelp.png
 - [ ] default_large_cactus_seedling.png
-- [ ] default_marram_grass_1.png
-- [ ] default_marram_grass_2.png
-- [ ] default_marram_grass_3.png
+- [x] default_marram_grass_1.png
+- [x] default_marram_grass_2.png
+- [x] default_marram_grass_3.png
 - [ ] default_papyrus.png
 - [ ] default_pine_bush_sapling.png
-- [ ] default_pine_bush_stem.png
+- [x] default_pine_bush_stem.png
 - [ ] default_pine_sapling.png
 - [ ] default_sapling.png
 
@@ -261,16 +265,16 @@ Done: 145 of 447
 
 ### flowers
 
-- [ ] flowers_chrysanthemum_green.png
-- [ ] flowers_dandelion_white.png
-- [ ] flowers_dandelion_yellow.png
-- [ ] flowers_geranium.png
-- [ ] flowers_mushroom_brown.png
-- [ ] flowers_mushroom_red.png
-- [ ] flowers_rose.png
-- [ ] flowers_tulip.png
-- [ ] flowers_tulip_black.png
-- [ ] flowers_viola.png
+- [x] flowers_chrysanthemum_green.png
+- [x] flowers_dandelion_white.png
+- [x] flowers_dandelion_yellow.png
+- [x] flowers_geranium.png
+- [x] flowers_mushroom_brown.png
+- [x] flowers_mushroom_red.png
+- [x] flowers_rose.png
+- [x] flowers_tulip.png
+- [x] flowers_tulip_black.png
+- [x] flowers_viola.png
 
 ### vessels
 
@@ -312,7 +316,7 @@ Done: 145 of 447
 - [ ] default_water_flowing_animated.png
 - [ ] default_water_source_animated.png
 
-## Nodeboxes (10/45)
+## Nodeboxes (12/45)
 
 ### beds
 
@@ -356,8 +360,8 @@ Done: 145 of 447
 
 ### flowers
 
-- [ ] flowers_waterlily.png
-- [ ] flowers_waterlily_bottom.png
+- [x] flowers_waterlily.png
+- [x] flowers_waterlily_bottom.png
 
 ### stairs
 

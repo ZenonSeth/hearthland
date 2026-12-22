@@ -288,3 +288,9 @@ stairs:slab_straw all,align_world=8 mtgwa_straw.png
 stairs:stair_inner_straw all,align_world=8 mtgwa_straw.png
 stairs:stair_outer_straw all,align_world=8 mtgwa_straw.png
 # farming end
+# waterlily start
+flowers:waterlily top,align_world=4 mtgwa_waterlily_top.png
+flowers:waterlily bottom,align_world=4 mtgwa_waterlily_bottom.png
+flowers:waterlily_waving top,align_world=4 mtgwa_waterlily_top.png
+flowers:waterlily_waving bottom,align_world=4 mtgwa_waterlily_bottom.png
+# waterlily end
