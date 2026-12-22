@@ -7,12 +7,14 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 Last updated 2026-12-21.
 
 - Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
-- Trees: apple bark and cut top (`tools/trees/v3/`) and apple planks with stairs and slabs (`tools/planks/v4/`, one 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
+- Trees: apple bark and cut top (`tools/trees/v3/`) and apple planks with stairs and slabs (`tools/planks/v10/`, three boards per 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
 - Apple wood is done and liked: bark, top, planks, fence, rail and gate (gate and fence sources in `tools/fences/v1/`).
-- Pine bark and top are done (`tools/trees/pine_v2/`, top from `pine_v1`); warm pine planks (`tools/planks/v7/`) done too.
-- Jungle, acacia, aspen: fence outlines are good, but plank colours may need tweaking. Trunks still to do.
+- Pine bark and top are done (`tools/trees/pine_v2/`, top from `pine_v1`); warm pine planks and fences (`tools/planks/v7/`) done too.
+- Jungle bark and top are done (`tools/trees/jungle_v8/`, run its `paint.py` then `finish.py`); jungle planks and fences (`tools/planks/v12/`) done too.
+- Aspen bark A, top and three-board planks done (`tools/trees/aspen_v1/`, `tools/planks/v9/`).
+- Acacia bark and top done (`tools/trees/acacia_v2/`, variant A; top rim recoloured in `acacia_top.png`); acacia planks and fences done too.
 - Idea: other patterns for the full plank nodes.
-- `tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `tools/planks/v7/gen.py` after it to keep the warm pine.
+- `tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `tools/planks/v7/gen.py` `v12/gen.py`, `v9/gen.py` and `v10/gen.py` after it to keep the pine, jungle and three-board aspen and apple textures.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`tools/ores/v1/`, recolors in `tools/ores/v2/`), mese and diamond generated (`tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
 - Not started: clay brick, obsidian & obsidian brick/block, metal blocks (will need their own block overlay/style separate from the stone/sandstone `mtgwa_block_overlay.png`), the other dirt_with_* nodes, plants, leaves, glass, nodeboxes, items and GUI.
 
@@ -25,9 +27,9 @@ Last updated 2026-12-21.
 - Still on the old dirt: the other dirt_with_* nodes (footsteps).
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 64 of 547
+Done: 81 of 547
 
-## Full blocks (world-align candidates) (62/163)
+## Full blocks (world-align candidates) (71/163)
 
 ### bones
 
@@ -39,12 +41,12 @@ Done: 64 of 547
 
 ### default
 
-- [ ] default_acacia_tree.png
-- [ ] default_acacia_tree_top.png
-- [~] default_acacia_wood.png
-- [ ] default_aspen_tree.png
-- [ ] default_aspen_tree_top.png
-- [~] default_aspen_wood.png
+- [x] default_acacia_tree.png
+- [x] default_acacia_tree_top.png
+- [x] default_acacia_wood.png
+- [x] default_aspen_tree.png
+- [x] default_aspen_tree_top.png
+- [x] default_aspen_wood.png
 - [ ] default_bookshelf.png
 - [ ] default_brick.png
 - [x] default_bronze_block.png
@@ -88,9 +90,9 @@ Done: 64 of 547
 - [x] default_grass_side.png
 - [x] default_gravel.png
 - [x] default_ice.png
-- [ ] default_jungletree.png
-- [ ] default_jungletree_top.png
-- [~] default_junglewood.png
+- [x] default_jungletree.png
+- [x] default_jungletree_top.png
+- [x] default_junglewood.png
 - [x] default_mese_block.png
 - [x] default_mineral_coal.png
 - [x] default_mineral_copper.png
@@ -397,7 +399,7 @@ Done: 64 of 547
 - [ ] default_water_flowing_animated.png
 - [ ] default_water_source_animated.png
 
-## Nodeboxes (2/45)
+## Nodeboxes (10/45)
 
 ### beds
 
@@ -417,14 +419,14 @@ Done: 64 of 547
 
 ### default
 
-- [~] default_fence_acacia_wood.png
-- [~] default_fence_aspen_wood.png
-- [~] default_fence_junglewood.png
-- [~] default_fence_pine_wood.png
-- [~] default_fence_rail_acacia_wood.png
-- [~] default_fence_rail_aspen_wood.png
-- [~] default_fence_rail_junglewood.png
-- [~] default_fence_rail_pine_wood.png
+- [x] default_fence_acacia_wood.png
+- [x] default_fence_aspen_wood.png
+- [x] default_fence_junglewood.png
+- [x] default_fence_pine_wood.png
+- [x] default_fence_rail_acacia_wood.png
+- [x] default_fence_rail_aspen_wood.png
+- [x] default_fence_rail_junglewood.png
+- [x] default_fence_rail_pine_wood.png
 - [x] default_fence_rail_wood.png
 - [x] default_fence_wood.png
 - [ ] default_mese_post_light_side.png
@@ -512,7 +514,7 @@ Done: 64 of 547
 - [ ] doors_door_glass.png
 - [ ] doors_door_obsidian_glass.png
 - [ ] doors_door_steel.png
-- [ ] doors_door_wood.png
+- [~] doors_door_wood.png
 
 ### xpanes
 

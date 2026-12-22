@@ -229,3 +229,9 @@ doors:gate_aspen_wood_closed all mtgwa_aspen_gate_wood.png
 doors:gate_aspen_wood_open all mtgwa_aspen_gate_wood.png
 default:pine_tree sides mtgwa_pine_tree.png
 default:pine_tree top,bottom mtgwa_pine_tree_top.png
+default:jungletree sides mtgwa_jungle_tree.png
+default:jungletree top,bottom mtgwa_jungle_tree_top.png
+default:aspen_tree sides mtgwa_aspen_tree.png
+default:aspen_tree top,bottom mtgwa_aspen_tree_top.png
+default:acacia_tree sides mtgwa_acacia_tree.png
+default:acacia_tree top,bottom mtgwa_acacia_tree_top.png
