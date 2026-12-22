@@ -22,6 +22,7 @@ Last updated 2026-12-22.
 - Chest and locked chest are done and liked: plank panels in a darker wood frame (`.tools/chest/v1/gen.py A`; it also writes the chest lines in override.txt).
 - Furnace is done and liked: dressed stone with an arched mouth, 12 frame fire when lit (`.tools/furnace/v1/gen.py wire`, which also writes the furnace lines in override.txt).
 - Fire is done and liked: the furnace flames on transparency, 12 frame loop (`.tools/fire/v1/gen.py wire`).
+- Green and dry grass tufts are done and liked: thin blades, dark base, a slightly different tip tint per height (`.tools/grasses/v5_tints/gen.py wire`). Jungle grass is done and liked too: 54x54 to match its 1.69 visual scale, loose muted leaves (`jungle_v2/gen.py wire`). Marram grass (`v4_dry_marram/`, whose `wire` also overwrites the dry grass) is wired in, not confirmed yet.
 - Not started: bones, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (farming, wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
@@ -33,7 +34,7 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 108 of 447
+Done: 119 of 447
 
 ## Full blocks (world-align candidates) (80/123)
 
@@ -178,7 +179,7 @@ Done: 108 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (1/74)
+## Plants, flowers, crops (redraw) (12/74)
 
 ### butterflies
 
@@ -199,22 +200,22 @@ Done: 108 of 447
 - [ ] default_coral_cyan.png
 - [ ] default_coral_green.png
 - [ ] default_coral_pink.png
-- [ ] default_dry_grass_1.png
-- [ ] default_dry_grass_2.png
-- [ ] default_dry_grass_3.png
-- [ ] default_dry_grass_4.png
-- [ ] default_dry_grass_5.png
+- [x] default_dry_grass_1.png
+- [x] default_dry_grass_2.png
+- [x] default_dry_grass_3.png
+- [x] default_dry_grass_4.png
+- [x] default_dry_grass_5.png
 - [ ] default_dry_shrub.png
 - [ ] default_emergent_jungle_sapling.png
 - [ ] default_fern_1.png
 - [ ] default_fern_2.png
 - [ ] default_fern_3.png
-- [ ] default_grass_1.png
-- [ ] default_grass_2.png
-- [ ] default_grass_3.png
-- [ ] default_grass_4.png
-- [ ] default_grass_5.png
-- [ ] default_junglegrass.png
+- [x] default_grass_1.png
+- [x] default_grass_2.png
+- [x] default_grass_3.png
+- [x] default_grass_4.png
+- [x] default_grass_5.png
+- [x] default_junglegrass.png
 - [ ] default_junglesapling.png
 - [ ] default_kelp.png
 - [ ] default_large_cactus_seedling.png
