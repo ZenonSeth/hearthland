@@ -38,6 +38,7 @@ Last updated 2026-12-22.
 - Bookshelf and vessels shelf, with their empty slot icons (`.tools/shelves/v1/gen.py wire`, which also puts the apple planks on their other faces), are done and liked.
 - Glass and obsidian glass: nodes, stairs and slabs, pane edges, doors and door icons (`.tools/glass/v1/gen.py wire`), done and liked.
 - Wool, all 15 colours: fine knit in natural dye colours (`.tools/wool/v2/gen.py wire`), done and liked. `.tools/wool/v1` holds the other weaves.
+- Simple and fancy bed with their icons: wool red and white cloth, apple fence wood (`.tools/beds/v3/gen.py wire`), done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
 - Not started: bones, cloud, the other full blocks still unticked below (wool etc.), liquids, the remaining nodeboxes, rails/signs/torches, the steel bar door, and items/entities/GUI apart from the two door icons.
 
@@ -50,7 +51,7 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 243 of 447
+Done: 258 of 447
 
 ## Full blocks (world-align candidates) (113/123)
 
@@ -326,23 +327,23 @@ Done: 243 of 447
 - [ ] default_water_flowing_animated.png
 - [ ] default_water_source_animated.png
 
-## Nodeboxes (20/45)
+## Nodeboxes (33/45)
 
 ### beds
 
-- [ ] beds_bed_foot.png
-- [ ] beds_bed_head.png
-- [ ] beds_bed_side1.png
-- [ ] beds_bed_side2.png
-- [ ] beds_bed_side_bottom.png
-- [ ] beds_bed_side_bottom_r.png
-- [ ] beds_bed_side_top.png
-- [ ] beds_bed_side_top_r.png
-- [ ] beds_bed_top1.png
-- [ ] beds_bed_top2.png
-- [ ] beds_bed_top_bottom.png
-- [ ] beds_bed_top_top.png
-- [ ] beds_bed_under.png
+- [x] beds_bed_foot.png
+- [x] beds_bed_head.png
+- [x] beds_bed_side1.png
+- [x] beds_bed_side2.png
+- [x] beds_bed_side_bottom.png
+- [x] beds_bed_side_bottom_r.png
+- [x] beds_bed_side_top.png
+- [x] beds_bed_side_top_r.png
+- [x] beds_bed_top1.png
+- [x] beds_bed_top2.png
+- [x] beds_bed_top_bottom.png
+- [x] beds_bed_top_top.png
+- [x] beds_bed_under.png
 
 ### default
 
@@ -447,12 +448,12 @@ Done: 243 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (14/150)
+## Items, entities, GUI and overlays (16/150)
 
 ### beds
 
-- [ ] beds_bed.png
-- [ ] beds_bed_fancy.png
+- [x] beds_bed.png
+- [x] beds_bed_fancy.png
 
 ### binoculars
 
