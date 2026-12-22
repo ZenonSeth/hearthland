@@ -35,8 +35,9 @@ Last updated 2026-12-22.
 - Apple, butterflies and firefly, with icons (`.tools/critters/v1/gen.py wire`) are done and liked.
 - Glass, drinking glass, steel and firefly bottles, with their inventory icons (`.tools/vessels/v1/gen.py wire`), are done and liked.
 - Obsidian, obsidian brick and block (baked, lit in the obsidian palette), clay brick (two courses per node, own top and bottom, left and right faces one course out of step so corners interlock) and its item, with stairs and slabs (`.tools/obsidian_brick/v2/gen.py wire`), are done and liked.
+- Bookshelf and vessels shelf, with their empty slot icons (`.tools/shelves/v1/gen.py wire`, which also puts the apple planks on their other faces), are done, not confirmed yet.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
-- Not started: bones, bookshelf, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
+- Not started: bones, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -47,9 +48,9 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 208 of 447
+Done: 212 of 447
 
-## Full blocks (world-align candidates) (96/123)
+## Full blocks (world-align candidates) (98/123)
 
 ### bones
 
@@ -67,7 +68,7 @@ Done: 208 of 447
 - [x] default_aspen_tree.png
 - [x] default_aspen_tree_top.png
 - [x] default_aspen_wood.png
-- [ ] default_bookshelf.png
+- [x] default_bookshelf.png
 - [x] default_brick.png
 - [x] default_bronze_block.png
 - [x] default_cactus_side.png
@@ -172,7 +173,7 @@ Done: 208 of 447
 
 ### vessels
 
-- [ ] vessels_shelf.png
+- [x] vessels_shelf.png
 
 ### wool
 
@@ -444,7 +445,7 @@ Done: 208 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (10/150)
+## Items, entities, GUI and overlays (12/150)
 
 ### beds
 
@@ -495,7 +496,7 @@ Done: 208 of 447
 - [ ] default_blueberries.png
 - [ ] default_book.png
 - [ ] default_book_written.png
-- [ ] default_bookshelf_slot.png
+- [x] default_bookshelf_slot.png
 - [ ] default_bronze_ingot.png
 - [x] default_clay_brick.png
 - [ ] default_clay_lump.png
@@ -656,7 +657,7 @@ Done: 208 of 447
 
 - [x] vessels_drinking_glass_inv.png
 - [ ] vessels_glass_fragments.png
-- [ ] vessels_shelf_slot.png
+- [x] vessels_shelf_slot.png
 
 ### xpanes
 

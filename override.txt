@@ -341,3 +341,7 @@ stairs:stair_outer_brick left,right,align_world=8 mtgwa_brick_side.png
 stairs:stair_outer_brick top,align_world=8 mtgwa_brick_top.png
 stairs:stair_outer_brick bottom,align_world=8 mtgwa_brick_bottom.png
 # obsidian brick end
+# shelves start
+default:bookshelf top,bottom,left,right mtgwa_apple_wood.png
+vessels:shelf top,bottom,left,right mtgwa_apple_wood.png
+# shelves end
