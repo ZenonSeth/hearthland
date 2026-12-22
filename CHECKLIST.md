@@ -6,26 +6,26 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 
 Last updated 2026-12-22.
 
-- Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `tools/masonry/v3/`, with stairs and slabs).
-- Trees: apple bark and cut top (`tools/trees/v3/`) and apple planks with stairs and slabs (`tools/planks/v10/`, three boards per 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
-- Apple wood is done and liked: bark, top, planks, fence, rail and gate (gate and fence sources in `tools/fences/v1/`).
-- Pine bark and top are done (`tools/trees/pine_v2/`, top from `pine_v1`); warm pine planks and fences (`tools/planks/v7/`) done too.
-- Jungle bark and top are done (`tools/trees/jungle_v9/gen.py`, which adds ridges and vines to the `jungle_v8` bark); jungle planks and fences (`tools/planks/v12/`) done too.
-- Aspen bark A, top and three-board planks done (`tools/trees/aspen_v1/`, `tools/planks/v9/`).
-- Acacia bark and top done (`tools/trees/acacia_v2/`, variant A; top rim recoloured in `acacia_top.png`); acacia planks and fences done too.
+- Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `.tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `.tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `.tools/masonry/v3/`, with stairs and slabs).
+- Trees: apple bark and cut top (`.tools/trees/v3/`) and apple planks with stairs and slabs (`.tools/planks/v10/`, three boards per 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
+- Apple wood is done and liked: bark, top, planks, fence, rail and gate (gate and fence sources in `.tools/fences/v1/`).
+- Pine bark and top are done (`.tools/trees/pine_v2/`, top from `pine_v1`); warm pine planks and fences (`.tools/planks/v7/`) done too.
+- Jungle bark and top are done (`.tools/trees/jungle_v9/gen.py`, which adds ridges and vines to the `jungle_v8` bark); jungle planks and fences (`.tools/planks/v12/`) done too.
+- Aspen bark A, top and three-board planks done (`.tools/trees/aspen_v1/`, `.tools/planks/v9/`).
+- Acacia bark and top done (`.tools/trees/acacia_v2/`, variant A; top rim recoloured in `acacia_top.png`); acacia planks and fences done too.
 - Idea: other patterns for the full plank nodes.
-- `tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `tools/planks/v7/gen.py` `v12/gen.py`, `v9/gen.py` and `v10/gen.py` after it to keep the pine, jungle and three-board aspen and apple textures.
-- Wood and steel doors with their inventory icons are done and liked (`tools/door/v4/`, `steel_v2/`, `items_v1/`). The door model mirrors both faces, so door textures are painted flipped.
-- Leaves are done: the 10 default ones, scripted with a leaf form per species (`tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `tools/leaves/acacia_v2/gen.py`). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
-- Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`tools/ores/v1/`, recolors in `tools/ores/v2/`), mese and diamond generated (`tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
-- Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`tools/metal_blocks/`, `tools/crystal_blocks/`, `tools/coal_block/`), and the mese lamp (`tools/meselamp/`).
+- `.tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `.tools/planks/v7/gen.py` `v12/gen.py`, `v9/gen.py` and `v10/gen.py` after it to keep the pine, jungle and three-board aspen and apple textures.
+- Wood and steel doors with their inventory icons are done and liked (`.tools/door/v4/`, `steel_v2/`, `items_v1/`). The door model mirrors both faces, so door textures are painted flipped.
+- Leaves are done: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v2/gen.py`). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
+- Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`.tools/ores/v1/`, recolors in `.tools/ores/v2/`), mese and diamond generated (`.tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
+- Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`.tools/metal_blocks/`, `.tools/crystal_blocks/`, `.tools/coal_block/`), and the mese lamp (`.tools/meselamp/`).
 - Not started: bones, chest, furnace, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (farming, wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
-- Other mods (not counted below): `moreores:silver_block` is done (`tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`tools/metal_blocks/v12/`), silver and mithril ores are done (`tools/ores/v5/`), `basic_materials:brass_block` is done (`tools/metal_blocks/v13/`).
+- Other mods (not counted below): `moreores:silver_block` is done (`.tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`.tools/metal_blocks/v12/`), silver and mithril ores are done (`.tools/ores/v5/`), `basic_materials:brass_block` is done (`.tools/metal_blocks/v13/`).
 - Scope: other mods covered are those `moreores` ones and brass. Further mod support goes in separate texture packs.
-- Metal block colours: steel is neutral grey (`tools/metal_blocks/v4/`). Cool blue (option A in `tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
+- Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Overrides are per node: nodes sharing a done texture still show the old one until added to override.txt.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
