@@ -294,3 +294,12 @@ flowers:waterlily bottom,align_world=4 mtgwa_waterlily_bottom.png
 flowers:waterlily_waving top,align_world=4 mtgwa_waterlily_top.png
 flowers:waterlily_waving bottom,align_world=4 mtgwa_waterlily_bottom.png
 # waterlily end
+# coral start
+default:sand_with_kelp all,align_world=8 mtgwa_sand.png
+default:coral_brown all,align_world=4 mtgwa_coral_brown.png
+default:coral_orange all,align_world=4 mtgwa_coral_orange.png
+default:coral_skeleton all,align_world=4 mtgwa_coral_skeleton.png
+default:coral_cyan all,align_world=4 mtgwa_coral_skeleton.png
+default:coral_green all,align_world=4 mtgwa_coral_skeleton.png
+default:coral_pink all,align_world=4 mtgwa_coral_skeleton.png
+# coral end

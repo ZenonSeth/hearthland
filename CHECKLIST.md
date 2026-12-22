@@ -29,7 +29,10 @@ Last updated 2026-12-22.
 - Flowers and mushrooms (`.tools/flowers/v1/gen.py wire`) are done and liked.
 - Water lily (`.tools/waterlily/v2/gen.py wire`) is done and liked.
 - Bush stems (`.tools/bush_stems/v1/gen.py wire`) are done and liked.
-- Not started: bones, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
+- Saplings (`.tools/saplings/v1/gen.py wire`, reuses the bush stem and flower scripts) are done and liked.
+- Papyrus, kelp and all six corals (`.tools/water_plants/v1/gen.py wire`) are done and liked.
+- Cactus and its seedling (`.tools/cactus/v2/gen.py wire`) are done and liked.
+- Not started: bones, bookshelf, clay brick, obsidian (block and brick), cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -40,9 +43,9 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 167 of 447
+Done: 188 of 447
 
-## Full blocks (world-align candidates) (87/123)
+## Full blocks (world-align candidates) (92/123)
 
 ### bones
 
@@ -63,8 +66,8 @@ Done: 167 of 447
 - [ ] default_bookshelf.png
 - [ ] default_brick.png
 - [x] default_bronze_block.png
-- [ ] default_cactus_side.png
-- [ ] default_cactus_top.png
+- [x] default_cactus_side.png
+- [x] default_cactus_top.png
 - [x] default_chest_front.png
 - [x] default_chest_lock.png
 - [x] default_chest_side.png
@@ -76,9 +79,9 @@ Done: 167 of 447
 - [x] default_coniferous_litter.png
 - [x] default_coniferous_litter_side.png
 - [x] default_copper_block.png
-- [ ] default_coral_brown.png
-- [ ] default_coral_orange.png
-- [ ] default_coral_skeleton.png
+- [x] default_coral_brown.png
+- [x] default_coral_orange.png
+- [x] default_coral_skeleton.png
 - [x] default_desert_cobble.png
 - [x] default_desert_sand.png
 - [x] default_desert_sandstone.png
@@ -185,7 +188,7 @@ Done: 167 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (49/74)
+## Plants, flowers, crops (redraw) (65/74)
 
 ### butterflies
 
@@ -195,24 +198,24 @@ Done: 167 of 447
 
 ### default
 
-- [ ] default_acacia_bush_sapling.png
+- [x] default_acacia_bush_sapling.png
 - [x] default_acacia_bush_stem.png
-- [ ] default_acacia_sapling.png
+- [x] default_acacia_sapling.png
 - [ ] default_apple.png
-- [ ] default_aspen_sapling.png
-- [ ] default_blueberry_bush_sapling.png
-- [ ] default_bush_sapling.png
+- [x] default_aspen_sapling.png
+- [x] default_blueberry_bush_sapling.png
+- [x] default_bush_sapling.png
 - [x] default_bush_stem.png
-- [ ] default_coral_cyan.png
-- [ ] default_coral_green.png
-- [ ] default_coral_pink.png
+- [x] default_coral_cyan.png
+- [x] default_coral_green.png
+- [x] default_coral_pink.png
 - [x] default_dry_grass_1.png
 - [x] default_dry_grass_2.png
 - [x] default_dry_grass_3.png
 - [x] default_dry_grass_4.png
 - [x] default_dry_grass_5.png
 - [x] default_dry_shrub.png
-- [ ] default_emergent_jungle_sapling.png
+- [x] default_emergent_jungle_sapling.png
 - [x] default_fern_1.png
 - [x] default_fern_2.png
 - [x] default_fern_3.png
@@ -222,17 +225,17 @@ Done: 167 of 447
 - [x] default_grass_4.png
 - [x] default_grass_5.png
 - [x] default_junglegrass.png
-- [ ] default_junglesapling.png
-- [ ] default_kelp.png
-- [ ] default_large_cactus_seedling.png
+- [x] default_junglesapling.png
+- [x] default_kelp.png
+- [x] default_large_cactus_seedling.png
 - [x] default_marram_grass_1.png
 - [x] default_marram_grass_2.png
 - [x] default_marram_grass_3.png
-- [ ] default_papyrus.png
-- [ ] default_pine_bush_sapling.png
+- [x] default_papyrus.png
+- [x] default_pine_bush_sapling.png
 - [x] default_pine_bush_stem.png
-- [ ] default_pine_sapling.png
-- [ ] default_sapling.png
+- [x] default_pine_sapling.png
+- [x] default_sapling.png
 
 ### farming
 
