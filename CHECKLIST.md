@@ -23,7 +23,9 @@ Last updated 2026-12-22.
 - Furnace is done and liked: dressed stone with an arched mouth, 12 frame fire when lit (`.tools/furnace/v1/gen.py wire`, which also writes the furnace lines in override.txt).
 - Fire is done and liked: the furnace flames on transparency, 12 frame loop (`.tools/fire/v1/gen.py wire`).
 - Green and dry grass tufts are done and liked: thin blades, dark base, a slightly different tip tint per height (`.tools/grasses/v5_tints/gen.py wire`). Jungle grass is done and liked too: 54x54 to match its 1.69 visual scale, loose muted leaves (`jungle_v2/gen.py wire`). Marram grass (`v4_dry_marram/`, whose `wire` also overwrites the dry grass) is wired in, not confirmed yet.
-- Not started: bones, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (farming, wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
+- Farming soils and straw are done and liked: `mtgwa_furrows*` and `mtgwa_wet_side` overlays on the three grounds, straw world-aligned with stairs and slabs (`.tools/farming/soil_v1/gen.py wire`, which also rewrites the farming block in override.txt).
+- Farming crops and seeds are done and liked (`.tools/farming/crops_v1/gen.py wire`): cotton flowers at stage 7, only wheat 8 is gold.
+- Not started: bones, bookshelf, clay brick, obsidian (block and brick), cactus, coral, cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
 
@@ -34,9 +36,9 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 119 of 447
+Done: 145 of 447
 
-## Full blocks (world-align candidates) (80/123)
+## Full blocks (world-align candidates) (87/123)
 
 ### bones
 
@@ -143,13 +145,13 @@ Done: 119 of 447
 
 ### farming
 
-- [ ] farming_desert_sand_soil.png
-- [ ] farming_desert_sand_soil_wet.png
-- [ ] farming_desert_sand_soil_wet_side.png
-- [ ] farming_soil.png
-- [ ] farming_soil_wet.png
-- [ ] farming_soil_wet_side.png
-- [ ] farming_straw.png
+- [x] farming_desert_sand_soil.png
+- [x] farming_desert_sand_soil_wet.png
+- [x] farming_desert_sand_soil_wet_side.png
+- [x] farming_soil.png
+- [x] farming_soil_wet.png
+- [x] farming_soil_wet_side.png
+- [x] farming_straw.png
 
 ### tnt
 
@@ -179,7 +181,7 @@ Done: 119 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (12/74)
+## Plants, flowers, crops (redraw) (29/74)
 
 ### butterflies
 
@@ -230,23 +232,23 @@ Done: 119 of 447
 
 ### farming
 
-- [ ] farming_cotton_1.png
-- [ ] farming_cotton_2.png
-- [ ] farming_cotton_3.png
-- [ ] farming_cotton_4.png
-- [ ] farming_cotton_5.png
-- [ ] farming_cotton_6.png
-- [ ] farming_cotton_7.png
-- [ ] farming_cotton_8.png
-- [ ] farming_cotton_wild.png
-- [ ] farming_wheat_1.png
-- [ ] farming_wheat_2.png
-- [ ] farming_wheat_3.png
-- [ ] farming_wheat_4.png
-- [ ] farming_wheat_5.png
-- [ ] farming_wheat_6.png
-- [ ] farming_wheat_7.png
-- [ ] farming_wheat_8.png
+- [x] farming_cotton_1.png
+- [x] farming_cotton_2.png
+- [x] farming_cotton_3.png
+- [x] farming_cotton_4.png
+- [x] farming_cotton_5.png
+- [x] farming_cotton_6.png
+- [x] farming_cotton_7.png
+- [x] farming_cotton_8.png
+- [x] farming_cotton_wild.png
+- [x] farming_wheat_1.png
+- [x] farming_wheat_2.png
+- [x] farming_wheat_3.png
+- [x] farming_wheat_4.png
+- [x] farming_wheat_5.png
+- [x] farming_wheat_6.png
+- [x] farming_wheat_7.png
+- [x] farming_wheat_8.png
 
 ### fire
 
@@ -375,7 +377,7 @@ Done: 119 of 447
 - [ ] xpanes_trapdoor_steel_bar.png
 - [ ] xpanes_trapdoor_steel_bar_side.png
 
-## Rails, signs, torches (0/24)
+## Rails, signs, torches (2/24)
 
 ### carts
 
@@ -399,8 +401,8 @@ Done: 119 of 447
 
 ### farming
 
-- [ ] farming_cotton_seed.png
-- [ ] farming_wheat_seed.png
+- [x] farming_cotton_seed.png
+- [x] farming_wheat_seed.png
 
 ### tnt
 
