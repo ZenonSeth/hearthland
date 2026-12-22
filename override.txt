@@ -1,5 +1,5 @@
 default:dirt all,align_world=8 mtgwa_dirt.png
-default:dirt_with_grass top,align_world=8 mtgwa_grass_top.png
+default:dirt_with_grass top,align_world=16 mtgwa_grass_top.png
 default:dirt_with_grass sides,align_world=8 mtgwa_grass_side.png
 default:dirt_with_grass bottom,align_world=8 mtgwa_dirt.png
 default:dirt_with_snow top,align_world=8 mtgwa_snow_top.png
@@ -7,10 +7,10 @@ default:dirt_with_snow sides,align_world=8 mtgwa_snow_side.png
 default:dirt_with_snow bottom,align_world=8 mtgwa_dirt.png
 default:snow all,align_world=8 mtgwa_snow_top.png
 default:snowblock all,align_world=8 mtgwa_snow_top.png
-default:dry_dirt_with_dry_grass top,align_world=8 mtgwa_dry_grass_top.png
+default:dry_dirt_with_dry_grass top,align_world=16 mtgwa_dry_grass_top.png
 default:dry_dirt_with_dry_grass sides,align_world=8 mtgwa_dry_grass_side.png
 default:dry_dirt_with_dry_grass bottom,align_world=8 mtgwa_dry_dirt.png
-default:dirt_with_dry_grass top,align_world=8 mtgwa_dry_grass_top.png
+default:dirt_with_dry_grass top,align_world=16 mtgwa_dry_grass_top.png
 default:dirt_with_dry_grass sides,align_world=8 mtgwa_dry_grass_side_on_dirt.png
 default:dirt_with_dry_grass bottom,align_world=8 mtgwa_dirt.png
 default:dry_dirt all,align_world=8 mtgwa_dry_dirt.png
@@ -244,6 +244,7 @@ default:aspen_leaves special1 default_aspen_leaves.png
 default:pine_needles all,align_world=8 mtgwa_pine_needles.png
 default:pine_needles special1 default_pine_needles.png
 # leaves end
+default:acacia_leaves sides,align_world=8 mtgwa_acacia_leaves_side.png
 default:chest top,bottom mtgwa_chest_top.png
 default:chest right,left,back mtgwa_chest_side.png
 default:chest front mtgwa_chest_front.png

@@ -16,7 +16,7 @@ Last updated 2026-12-22.
 - Idea: other patterns for the full plank nodes.
 - `.tools/planks/v5/wire.py` writes the planks, stairs, fence and gate lines in override.txt; rerun `.tools/planks/v7/gen.py` `v12/gen.py`, `v9/gen.py` and `v10/gen.py` after it to keep the pine, jungle and three-board aspen and apple textures.
 - Wood and steel doors with their inventory icons are done and liked (`.tools/door/v4/`, `steel_v2/`, `items_v1/`). The door model mirrors both faces, so door textures are painted flipped.
-- Leaves are done: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v2/gen.py`). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
+- Leaves are done: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v3/gen.py A wire` with separate canopy sides from `.tools/leaves/acacia_sides_v1/gen.py wire`, not confirmed yet). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`.tools/ores/v1/`, recolors in `.tools/ores/v2/`), mese and diamond generated (`.tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
 - Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`.tools/metal_blocks/`, `.tools/crystal_blocks/`, `.tools/coal_block/`), and the mese lamp (`.tools/meselamp/`).
 - Chest and locked chest are done and liked: plank panels in a darker wood frame (`.tools/chest/v1/gen.py A`; it also writes the chest lines in override.txt).
@@ -32,6 +32,8 @@ Last updated 2026-12-22.
 - Saplings (`.tools/saplings/v1/gen.py wire`, reuses the bush stem and flower scripts) are done and liked.
 - Papyrus, kelp and all six corals (`.tools/water_plants/v1/gen.py wire`) are done and liked.
 - Cactus and its seedling (`.tools/cactus/v2/gen.py wire`) are done and liked.
+- Apple, butterflies and firefly, with icons (`.tools/critters/v1/gen.py wire`) are done and liked.
+- Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
 - Not started: bones, bookshelf, clay brick, obsidian (block and brick), cloud, the other full blocks still unticked below (wool etc.), plants, glass and liquids, the remaining nodeboxes, rails/signs/torches, the other doors, and items/entities/GUI apart from the two door icons.
 
 ## Notes
@@ -43,7 +45,7 @@ Last updated 2026-12-22.
 - Still on the old textures: `default:dirt_with_grass_footsteps`.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 188 of 447
+Done: 197 of 447
 
 ## Full blocks (world-align candidates) (92/123)
 
@@ -188,20 +190,20 @@ Done: 188 of 447
 - [ ] wool_white.png
 - [ ] wool_yellow.png
 
-## Plants, flowers, crops (redraw) (65/74)
+## Plants, flowers, crops (redraw) (70/74)
 
 ### butterflies
 
-- [ ] butterflies_butterfly_red_animated.png
-- [ ] butterflies_butterfly_violet_animated.png
-- [ ] butterflies_butterfly_white_animated.png
+- [x] butterflies_butterfly_red_animated.png
+- [x] butterflies_butterfly_violet_animated.png
+- [x] butterflies_butterfly_white_animated.png
 
 ### default
 
 - [x] default_acacia_bush_sapling.png
 - [x] default_acacia_bush_stem.png
 - [x] default_acacia_sapling.png
-- [ ] default_apple.png
+- [x] default_apple.png
 - [x] default_aspen_sapling.png
 - [x] default_blueberry_bush_sapling.png
 - [x] default_bush_sapling.png
@@ -264,7 +266,7 @@ Done: 188 of 447
 ### fireflies
 
 - [ ] fireflies_bottle_animated.png
-- [ ] fireflies_firefly_animated.png
+- [x] fireflies_firefly_animated.png
 
 ### flowers
 
@@ -440,7 +442,7 @@ Done: 188 of 447
 
 - [ ] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (3/150)
+## Items, entities, GUI and overlays (7/150)
 
 ### beds
 
@@ -465,9 +467,9 @@ Done: 188 of 447
 
 ### butterflies
 
-- [ ] butterflies_butterfly_red.png
-- [ ] butterflies_butterfly_violet.png
-- [ ] butterflies_butterfly_white.png
+- [x] butterflies_butterfly_red.png
+- [x] butterflies_butterfly_violet.png
+- [x] butterflies_butterfly_white.png
 
 ### carts
 
@@ -605,7 +607,7 @@ Done: 188 of 447
 
 - [ ] fireflies_bottle.png
 - [ ] fireflies_bugnet.png
-- [ ] fireflies_firefly.png
+- [x] fireflies_firefly.png
 
 ### keys
 
