@@ -42,7 +42,9 @@ Last updated 2026-12-22.
 - Water and river water, still and flowing (`.tools/water/v3/gen.py wire`, generated gentle waves; `v1` glints and `v2` old-project normal maps also have a `wire` option for comparing), done and liked. Test with reflections on and off; reflections need waving water and dynamic shadows on, and halve the texture colour.
 - Lava, still and flowing (`.tools/lava/v3/gen.py wire`, hard crust plates that drift, merge and split; `v2` has still plates in three crust amounts), done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
-- Not started: bones, cloud, the other full blocks still unticked below, the remaining nodeboxes, rails/signs/torches, the steel bar door, and items/entities/GUI apart from the two door icons.
+- Trapdoors, steel bars, wall signs and the mese post light (`.tools/nodeboxes/v2/gen.py wire`) are done and liked.
+- Steel bar door with its icon, and the two sign icons (`.tools/nodeboxes/bar_door_v1/gen.py wire`) are done, not confirmed yet.
+- Not started: bones, cloud, the other full blocks still unticked below, rails/signs/torches, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
 
@@ -53,7 +55,7 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 267 of 447
+Done: 283 of 447
 
 ## Full blocks (world-align candidates) (113/123)
 
@@ -329,7 +331,7 @@ Done: 267 of 447
 - [x] default_water_flowing_animated.png
 - [x] default_water_source_animated.png
 
-## Nodeboxes (33/45)
+## Nodeboxes (45/45)
 
 ### beds
 
@@ -359,17 +361,17 @@ Done: 267 of 447
 - [x] default_fence_rail_pine_wood.png
 - [x] default_fence_rail_wood.png
 - [x] default_fence_wood.png
-- [ ] default_mese_post_light_side.png
-- [ ] default_mese_post_light_side_dark.png
-- [ ] default_sign_wall_steel.png
-- [ ] default_sign_wall_wood.png
+- [x] default_mese_post_light_side.png
+- [x] default_mese_post_light_side_dark.png
+- [x] default_sign_wall_steel.png
+- [x] default_sign_wall_wood.png
 
 ### doors
 
-- [ ] doors_trapdoor.png
-- [ ] doors_trapdoor_side.png
-- [ ] doors_trapdoor_steel.png
-- [ ] doors_trapdoor_steel_side.png
+- [x] doors_trapdoor.png
+- [x] doors_trapdoor_side.png
+- [x] doors_trapdoor_steel.png
+- [x] doors_trapdoor_steel_side.png
 
 ### flowers
 
@@ -387,12 +389,12 @@ Done: 267 of 447
 
 ### xpanes
 
-- [ ] xpanes_bar.png
-- [ ] xpanes_bar_top.png
+- [x] xpanes_bar.png
+- [x] xpanes_bar_top.png
 - [x] xpanes_edge.png
 - [x] xpanes_edge_obsidian.png
-- [ ] xpanes_trapdoor_steel_bar.png
-- [ ] xpanes_trapdoor_steel_bar_side.png
+- [x] xpanes_trapdoor_steel_bar.png
+- [x] xpanes_trapdoor_steel_bar_side.png
 
 ## Rails, signs, torches (2/24)
 
@@ -432,7 +434,7 @@ Done: 267 of 447
 - [ ] tnt_gunpowder_straight.png
 - [ ] tnt_gunpowder_t_junction.png
 
-## Mesh and other node models (5/7)
+## Mesh and other node models (6/7)
 
 ### default
 
@@ -448,9 +450,9 @@ Done: 267 of 447
 
 ### xpanes
 
-- [ ] xpanes_door_steel_bar.png
+- [x] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (16/150)
+## Items, entities, GUI and overlays (19/150)
 
 ### beds
 
@@ -523,8 +525,8 @@ Done: 267 of 447
 - [ ] default_mese_crystal_fragment.png
 - [ ] default_obsidian_shard.png
 - [ ] default_paper.png
-- [ ] default_sign_steel.png
-- [ ] default_sign_wood.png
+- [x] default_sign_steel.png
+- [x] default_sign_wood.png
 - [ ] default_snowball.png
 - [ ] default_steel_ingot.png
 - [ ] default_stick.png
@@ -666,7 +668,7 @@ Done: 267 of 447
 
 ### xpanes
 
-- [ ] xpanes_item_steel_bar.png
+- [x] xpanes_item_steel_bar.png
 
 ## Later
 
