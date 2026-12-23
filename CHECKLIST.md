@@ -18,7 +18,7 @@ Last updated 2026-12-22.
 - Wood and steel doors with their inventory icons are done and liked (`.tools/door/v4/`, `steel_v2/`, `items_v1/`). The door model mirrors both faces, so door textures are painted flipped.
 - Leaves are done and liked: the 10 default ones, scripted with a leaf form per species (`.tools/leaves/v1/gen.py`, which also rewrites the leaves block at the end of override.txt; acacia is drawn by `.tools/leaves/acacia_v3/gen.py A wire` with separate canopy sides from `.tools/leaves/acacia_sides_v1/gen.py wire`). Canopies are world-aligned `mtgwa_*` files; the 32px files under the original names serve simple mode and bushes.
 - Ores (done and liked): coal, iron (rust), copper, tin (silvery), gold from Strata overlays (`.tools/ores/v1/`, recolors in `.tools/ores/v2/`), mese and diamond generated (`.tools/ores/v4_embedded/gen.py`); all are `mtgwa_mineral_<ore>.png` overlays on `mtgwa_stone.png` in override.txt. Own 32x32 `default_stone.png` is the fallback base for other mods' ores.
-- Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`.tools/metal_blocks/`, `.tools/crystal_blocks/`, `.tools/coal_block/`), and the mese lamp (`.tools/meselamp/`).
+- Also done: gravel, clay, ice, permafrost (plain, moss, stones), coniferous and rainforest litter, and the metal, coal, mese and diamond blocks (`.tools/metal_blocks/`, `.tools/crystal_blocks/`, `.tools/coal_block/`).
 - Chest and locked chest are done and liked: plank panels in a darker wood frame (`.tools/chest/v1/gen.py A`; it also writes the chest lines in override.txt).
 - Furnace is done and liked: dressed stone with an arched mouth, 12 frame fire when lit (`.tools/furnace/v1/gen.py wire`, which also writes the furnace lines in override.txt).
 - Fire is done and liked: the furnace flames on transparency, 12 frame loop (`.tools/fire/v1/gen.py wire`).
@@ -42,7 +42,7 @@ Last updated 2026-12-22.
 - Water and river water, still and flowing (`.tools/water/v3/gen.py wire`, generated gentle waves; `v1` glints and `v2` old-project normal maps also have a `wire` option for comparing), done and liked. Test with reflections on and off; reflections need waving water and dynamic shadows on, and halve the texture colour.
 - Lava, still and flowing (`.tools/lava/v3/gen.py wire`, hard crust plates that drift, merge and split; `v2` has still plates in three crust amounts), done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
-- Trapdoors, steel bars, wall signs and the mese post light (`.tools/nodeboxes/v2/gen.py wire`) are done and liked.
+- Trapdoors, steel bars and wall signs (`.tools/nodeboxes/v2/gen.py wire`) are done and liked.
 - Steel bar door with its icon, and the two sign icons (`.tools/nodeboxes/bar_door_v1/gen.py wire`) are done and liked.
 - Ladders and the torch with its icon (`.tools/ladder_torch/v2/gen.py wire`) are done and liked.
 - Rails: normal, powered and brake (`.tools/rails/v1/gen.py wire`), and the moreores copper rail (`.tools/rails/copper_v1/gen.py wire`), are done and liked.
@@ -65,6 +65,8 @@ Last updated 2026-12-22.
 - Steel buckets, empty and with water, river water and lava (`.tools/buckets/v1/gen.py wire`), are done and liked.
 - Wheat, flour, bread, cotton and string items (`.tools/farming/items_v1/gen.py wire`) are done and liked.
 - All 15 dyes, pigment in a wooden dish in the wool colours (`.tools/dyes/v1/gen.py wire`), done and liked.
+- Mese lamp, leaded glass panes around an octagon (`.tools/meselamp/v6/gen.py wire leaded`), done and liked.
+- Mese post light, one tall leaded pane with a small pane above and below (`.tools/meselamp/post_v1/gen.py wire`), done and liked. `.tools/nodeboxes/v2/gen.py wire` would overwrite it with the old design.
 - Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
