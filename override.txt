@@ -361,3 +361,4 @@ wool:violet all,align_world=8 mtgwa_wool_violet.png
 wool:magenta all,align_world=8 mtgwa_wool_magenta.png
 wool:pink all,align_world=8 mtgwa_wool_pink.png
 default:cloud all,align_world=8 mtgwa_cloud.png
+default:steel_ingot inventory,wield default_steel_ingot.png

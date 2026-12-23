@@ -49,7 +49,10 @@ Last updated 2026-12-22.
 - Rail cart with its icon faces (`.tools/cart/v5/gen.py wire`, body covers the wheel tops, see-through below) is done and liked.
 - TNT, gunpowder trails, TNT stick and explosion particles (`.tools/tnt/v2/gen.py wire`) are done and liked.
 - Bones block (`.tools/bones/v2/gen.py wire framed`; `plain` has no frame) is done and liked.
-- Cloud block and footprint (`.tools/cloud_footprint/v1/gen.py wire`) are done, not confirmed yet.
+- Cloud block and footprint (`.tools/cloud_footprint/v1/gen.py wire`) are done and liked.
+- Lumps and flint, silver and mithril included (`.tools/lumps/v2/gen.py wire`), are done and liked.
+- Ingots, silver and mithril included (`.tools/ingots/v2/gen.py wire`, which also keeps our steel ingot when technic renames it to wrought iron), are done and liked.
+- Diamond, mese crystal and fragment, obsidian shard (`.tools/gems/v1/gen.py wire`) are done and liked.
 - Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
@@ -61,7 +64,7 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks with `default_footprint.png` on top.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 328 of 447
+Done: 344 of 447
 
 ## Full blocks (world-align candidates) (123/123)
 
@@ -458,7 +461,7 @@ Done: 328 of 447
 
 - [x] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (31/150)
+## Items, entities, GUI and overlays (47/150)
 
 ### beds
 
@@ -510,34 +513,34 @@ Done: 328 of 447
 - [ ] default_book.png
 - [ ] default_book_written.png
 - [x] default_bookshelf_slot.png
-- [ ] default_bronze_ingot.png
+- [x] default_bronze_ingot.png
 - [x] default_clay_brick.png
-- [ ] default_clay_lump.png
-- [ ] default_coal_lump.png
-- [ ] default_copper_ingot.png
-- [ ] default_copper_lump.png
-- [ ] default_diamond.png
+- [x] default_clay_lump.png
+- [x] default_coal_lump.png
+- [x] default_copper_ingot.png
+- [x] default_copper_lump.png
+- [x] default_diamond.png
 - [ ] default_fence_overlay.png
 - [ ] default_fence_rail_overlay.png
-- [ ] default_flint.png
+- [x] default_flint.png
 - [ ] default_furnace_fire_bg.png
 - [ ] default_furnace_fire_fg.png
-- [ ] default_gold_ingot.png
-- [ ] default_gold_lump.png
+- [x] default_gold_ingot.png
+- [x] default_gold_lump.png
 - [ ] default_invisible_node_overlay.png
-- [ ] default_iron_lump.png
+- [x] default_iron_lump.png
 - [ ] default_item_smoke.png
-- [ ] default_mese_crystal.png
-- [ ] default_mese_crystal_fragment.png
-- [ ] default_obsidian_shard.png
+- [x] default_mese_crystal.png
+- [x] default_mese_crystal_fragment.png
+- [x] default_obsidian_shard.png
 - [ ] default_paper.png
 - [x] default_sign_steel.png
 - [x] default_sign_wood.png
 - [ ] default_snowball.png
-- [ ] default_steel_ingot.png
+- [x] default_steel_ingot.png
 - [ ] default_stick.png
-- [ ] default_tin_ingot.png
-- [ ] default_tin_lump.png
+- [x] default_tin_ingot.png
+- [x] default_tin_lump.png
 - [ ] default_tool_bronzeaxe.png
 - [ ] default_tool_bronzepick.png
 - [ ] default_tool_bronzeshovel.png
@@ -676,7 +679,7 @@ Done: 328 of 447
 
 - [x] xpanes_item_steel_bar.png
 
-## moreores (4/18, not in the total)
+## moreores (8/18, not in the total)
 
 Blocks and ores are already done (see Notes). Make the lumps, ingots and tools together with the default ones, so they share shapes.
 
@@ -684,10 +687,10 @@ Blocks and ores are already done (see Notes). Make the lumps, ingots and tools t
 - [x] moreores_copper_rail_curved.png
 - [x] moreores_copper_rail_t_junction.png
 - [x] moreores_copper_rail_crossing.png
-- [ ] moreores_silver_lump.png
-- [ ] moreores_silver_ingot.png
-- [ ] moreores_mithril_lump.png
-- [ ] moreores_mithril_ingot.png
+- [x] moreores_silver_lump.png
+- [x] moreores_silver_ingot.png
+- [x] moreores_mithril_lump.png
+- [x] moreores_mithril_ingot.png
 - [ ] moreores_tool_silverpick.png
 - [ ] moreores_tool_silvershovel.png
 - [ ] moreores_tool_silveraxe.png
