@@ -77,20 +77,24 @@ Last updated 2026-12-23.
 - `character.png` must stay 64x32: `skinsdb` cuts its previews from fixed pixel positions, so a larger skin breaks them.
 - Fence and fence rail icon stencils, 32x32 (`.tools/fences/overlay_v1/gen.py wire`), are done and liked.
 - Fence rework without the dark outlines, about 10% darker (`.tools/fences/v2/gen.py wire`): fence, rail and gate in all five woods are done and liked. Rerunning `.tools/planks/v5/wire.py`, `v7/gen.py` or `v12/gen.py` brings the outlines back; run `v2` after them.
-- Planks with lighter board lines and nails (`.tools/planks/v13/gen.py wire`): all five woods are in the pack, not confirmed yet. Rerun it after any older `.tools/planks` script, which would bring the dark lines back.
+- Planks with lighter board lines and nails (`.tools/planks/v13/gen.py wire`): all five woods are done and liked. Rerun it after any older `.tools/planks` script, which would bring the dark lines back.
+- Unified Inventory panels and slots (`.tools/unified_inventory/v1/gen.py wire`; the form panel is a copy of `gui_formbg.png`, so rerun it if that changes) are done and liked.
+- Unified Inventory page arrows, search, trash slot, crafting arrows, clear, rotate and mapgen ore icons (`.tools/unified_inventory/icons_v1/gen.py wire`; search and clear are copies of the creative ones, so rerun it if those change) are done and liked.
+- Unified Inventory tab, category, bag and symbol icons (`.tools/unified_inventory/icons_v2/gen.py wire`) are done and liked.
+- Unified Inventory waypoint page and craft patterns (`.tools/unified_inventory/waypoints_v1/gen.py wire`; the button backgrounds, XYZ and `ui_no.png` are layered unscaled, so keep them all 32x32) are done and liked.
 - Left as the original on purpose (`[-]` below): `default_invisible_node_overlay.png` (developer marker for hidden nodes), `doors_hidden_segment.png` (icon of a hidden node, never seen in normal play) and the two unused torch files.
 
 ## Notes
 
 - Other mods (not counted below): `moreores:silver_block` is done (`.tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`.tools/metal_blocks/v12/`), silver and mithril ores are done (`.tools/ores/v5/`), `basic_materials:brass_block` is done (`.tools/metal_blocks/v13/`).
 - `3d_armor` (not counted below, 166 textures) is all done and liked. The steel set with shield, previews and icons, and the character preview are done and liked (`.tools/armor/plate_v1/gen.py wire`, then `.tools/armor/plate_v3/gen.py wire` for the redrawn helmet and boots icons; build further metals from v3; the left and right legs overlap in the model, so `weld()` in `plate_v1/gen.py` makes the shared inner pixels equal (2 columns on leggings, 3 on boots), needed for every set; the shallow neckline is in `plate_v1/gen.py`, the first open one in `plate_v1/gen_open_neck.py`; `.tools/armor/model.py` renders sets on the real model). Bronze (hammered, leather trim), gold (red trim, `fluted` is used for now; `polished` and `feathered` are kept in `.tools/armor/metals_v2/`) and mithril (scaled, blue to violet, silver trim) with shields are done and liked (`.tools/armor/metals_v1/gen.py wire`, then `.tools/armor/metals_v2/gen.py wire <gold variant>` for bronze and gold, then `.tools/armor/mithril_v2/gen.py wire` for mithril with a scaled waist and shield and no rivets). Diamond and crystal (cut gem panels in thin gunmetal frames, sparkles and slight colour fringes) with shields are done and liked (`.tools/armor/gems_v3/gen.py wire`). Wood (planks tied with cord) and cactus (ribbed hide with spines and stitched edges) with plain and steel-rimmed enhanced shields are done and liked (`.tools/armor/plants_v1/gen.py wire`, then `.tools/armor/wood_v2/gen.py wire` for wood with single nailed boards on helmet and boots). Nether (rough dark plate with glowing cracks, `.tools/armor/nether_v1/gen.py wire`) and admin (see-through with cyan and magenta neon lines, `.tools/armor/admin_v1/gen.py wire`; worn armor pixels can only be fully opaque or fully clear) with shields are done and liked. Armor stands (wood on stone; cord, steel or copper fittings), faint slot icons and `inventory_plus_armor` are done and liked (`.tools/armor/stand_v1/gen.py wire`).
-- Scope: other mods covered are `moreores` (silver, mithril and the copper rail, listed under "moreores" below) and the brass block. Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
+- Scope: other mods covered are `moreores` (silver, mithril and the copper rail, listed under "moreores" below), the brass block, `3d_armor`, and `unified_inventory` with `unified_inventory_plus` (listed below). Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
 - Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Every finished texture also exists under its original name as a 32x32 fallback, for nodes and mods not in override.txt (`.tools/fallbacks/v1/gen.py wire`; rerun it after changing a base texture, and add new world-aligned textures to it).
 - `default:dirt_with_grass_footsteps` uses the fallbacks with `default_footprint.png` on top.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 441 of 447
+Done: 443 of 447 (the other 4 left original on purpose)
 
 ## Full blocks (world-align candidates) (123/123)
 
@@ -728,8 +732,91 @@ Blocks and ores are already done (see Notes). Make the lumps, ingots and tools t
 - [x] moreores_tool_mithrilsword.png
 - [x] moreores_tool_mithrilhoe.png
 
+## unified_inventory and unified_inventory_plus (62/62, not in the total)
+
+Icons 32x32 like our other menu icons. The craft patterns are 16x16, since they are only drawn about 20 px wide. `ui_crafting_long_arrow.png`, `pattern_*` belong to `unified_inventory_plus`, the rest to `unified_inventory`.
+
+Skipped: `ui_group.png`, `ui_home_icon.png` and `pattern_rotate2.png` (unused), `ui_blank_image.png` (blank placeholder).
+
+### Panels and slots
+
+- [x] ui_formbg_9_sliced.png
+- [x] ui_smallbg_9_sliced.png
+- [x] ui_single_slot.png
+- [x] ui_single_slot_bright.png
+
+### Adapt from our existing art
+
+- [x] ui_left_icon.png
+- [x] ui_right_icon.png
+- [x] ui_doubleleft_icon.png
+- [x] ui_doubleright_icon.png
+- [x] ui_skip_backward_icon.png
+- [x] ui_skip_forward_icon.png
+- [x] ui_search_icon.png
+- [x] ui_trash_slot_icon.png
+- [x] ui_crafting_arrow.png
+- [x] ui_crafting_long_arrow.png
+- [x] ui_craft_mapgen_ore.png
+- [x] pattern_clear.png
+- [x] pattern_rotate.png
+
+### New icons
+
+- [x] ui_craft_icon.png
+- [x] ui_craftguide_icon.png
+- [x] ui_craftgrid_icon.png
+- [x] ui_bags_icon.png
+- [x] ui_sethome_icon.png
+- [x] ui_gohome_icon.png
+- [x] ui_sun_icon.png
+- [x] ui_moon_icon.png
+- [x] ui_trash_icon.png
+- [x] ui_reset_icon.png
+- [x] ui_waypoints_icon.png
+- [x] ui_category_all.png
+- [x] ui_category_none.png
+- [x] ui_no.png
+- [x] ui_ok_icon.png
+- [x] ui_pencil_icon.png
+- [x] ui_teleport.png
+- [x] bags_small.png
+- [x] bags_medium.png
+- [x] bags_large.png
+
+### Waypoint page
+
+- [x] ui_1_icon.png
+- [x] ui_2_icon.png
+- [x] ui_3_icon.png
+- [x] ui_4_icon.png
+- [x] ui_5_icon.png
+- [x] ui_xyz_icon.png
+- [x] ui_on_icon.png
+- [x] ui_off_icon.png
+- [x] ui_waypoint_set_icon.png
+- [x] ui_circular_arrows_icon.png
+- [x] ui_red_icon_background.png
+- [x] ui_green_icon_background.png
+- [x] ui_blue_icon_background.png
+
+### Craft patterns
+
+- [x] pattern_1.png
+- [x] pattern_3.png
+- [x] pattern_3b.png
+- [x] pattern_4.png
+- [x] pattern_5.png
+- [x] pattern_6.png
+- [x] pattern_6b.png
+- [x] pattern_6c.png
+- [x] pattern_7.png
+- [x] pattern_8.png
+- [x] pattern_9.png
+- [x] pattern_10.png
+
 ## Later
 
 - [x] `3d_armor` (in Hearthland itself, see Notes)
-- [ ] Popular mods: `unified_inventory` / `unified_inventory_plus` (probably)
+- [x] `unified_inventory` / `unified_inventory_plus` (in Hearthland itself, 62 textures listed above)
 - [ ] Before publishing, once all textures are final: run optipng (lossless) and/or pngquant (lossy, check the results by eye) on everything in `textures/`. Do it last, since rerunning any `.tools` script writes unoptimised files again.
