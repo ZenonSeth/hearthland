@@ -48,6 +48,8 @@ Last updated 2026-12-22.
 - Rails: normal, powered and brake (`.tools/rails/v1/gen.py wire`), and the moreores copper rail (`.tools/rails/copper_v1/gen.py wire`), are done and liked.
 - Rail cart with its icon faces (`.tools/cart/v5/gen.py wire`, body covers the wheel tops, see-through below) is done and liked.
 - TNT, gunpowder trails, TNT stick and explosion particles (`.tools/tnt/v2/gen.py wire`) are done and liked.
+- Bones block (`.tools/bones/v2/gen.py wire framed`; `plain` has no frame) is done and liked.
+- Cloud block and footprint (`.tools/cloud_footprint/v1/gen.py wire`) are done, not confirmed yet.
 - Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
@@ -56,20 +58,20 @@ Last updated 2026-12-22.
 - Scope: other mods covered are `moreores` (silver, mithril and the copper rail, listed under "moreores" below) and the brass block. Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
 - Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Every finished texture also exists under its original name as a 32x32 fallback, for nodes and mods not in override.txt (`.tools/fallbacks/v1/gen.py wire`; rerun it after changing a base texture, and add new world-aligned textures to it).
-- `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
+- `default:dirt_with_grass_footsteps` uses the fallbacks with `default_footprint.png` on top.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 321 of 447
+Done: 328 of 447
 
-## Full blocks (world-align candidates) (116/123)
+## Full blocks (world-align candidates) (123/123)
 
 ### bones
 
-- [ ] bones_bottom.png
-- [ ] bones_front.png
-- [ ] bones_rear.png
-- [ ] bones_side.png
-- [ ] bones_top.png
+- [x] bones_bottom.png
+- [x] bones_front.png
+- [x] bones_rear.png
+- [x] bones_side.png
+- [x] bones_top.png
 
 ### default
 
@@ -89,7 +91,7 @@ Done: 321 of 447
 - [x] default_chest_side.png
 - [x] default_chest_top.png
 - [x] default_clay.png
-- [ ] default_cloud.png
+- [x] default_cloud.png
 - [x] default_coal_block.png
 - [x] default_cobble.png
 - [x] default_coniferous_litter.png
@@ -111,7 +113,7 @@ Done: 321 of 447
 - [x] default_dry_dirt.png
 - [x] default_dry_grass.png
 - [x] default_dry_grass_side.png
-- [ ] default_footprint.png
+- [x] default_footprint.png
 - [x] default_furnace_bottom.png
 - [x] default_furnace_front.png
 - [x] default_furnace_front_active.png
