@@ -1,6 +1,6 @@
 # Hearthland texture checklist
 
-Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progress (in the pack, not happy with it yet).
+Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progress (in the pack, not happy with it yet). `[-]` = left as the original on purpose.
 
 ## Status
 
@@ -75,7 +75,10 @@ Last updated 2026-12-23.
 - Creative and craft guide icons (`.tools/menu_icons/v1/gen.py wire`, then `.tools/menu_icons/v2/gen.py wire` for the faint trash icon, which sits behind a slot, and `.tools/menu_icons/v3/gen.py wire` for the arrows; the furnace icon is the first frame of our lit furnace) are done and liked.
 - Player skin `character.png` (not counted below), the settler outfit, and the flat player sprites made from it (`.tools/player_skin/v1/gen.py wire settler`, then `.tools/player_skin/v2/gen.py wire` for the 64x32 skin; `sam` and `traveller` are the other outfits) are done and liked.
 - `character.png` must stay 64x32: `skinsdb` cuts its previews from fixed pixel positions, so a larger skin breaks them.
-- Not started: the helper overlays and the two unused torch files, all still unticked below.
+- Fence and fence rail icon stencils, 32x32 (`.tools/fences/overlay_v1/gen.py wire`), are done and liked.
+- Fence rework without the dark outlines, about 10% darker (`.tools/fences/v2/gen.py wire`): fence, rail and gate in all five woods are done and liked. Rerunning `.tools/planks/v5/wire.py`, `v7/gen.py` or `v12/gen.py` brings the outlines back; run `v2` after them.
+- Planks with lighter board lines and nails (`.tools/planks/v13/gen.py wire`): all five woods are in the pack, not confirmed yet. Rerun it after any older `.tools/planks` script, which would bring the dark lines back.
+- Left as the original on purpose (`[-]` below): `default_invisible_node_overlay.png` (developer marker for hidden nodes), `doors_hidden_segment.png` (icon of a hidden node, never seen in normal play) and the two unused torch files.
 
 ## Notes
 
@@ -484,7 +487,7 @@ Done: 441 of 447
 
 - [x] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (106/150)
+## Items, entities, GUI and overlays (146/150, the other 4 left original on purpose)
 
 ### beds
 
@@ -543,14 +546,14 @@ Done: 441 of 447
 - [x] default_copper_ingot.png
 - [x] default_copper_lump.png
 - [x] default_diamond.png
-- [ ] default_fence_overlay.png
-- [ ] default_fence_rail_overlay.png
+- [x] default_fence_overlay.png
+- [x] default_fence_rail_overlay.png
 - [x] default_flint.png
 - [x] default_furnace_fire_bg.png
 - [x] default_furnace_fire_fg.png
 - [x] default_gold_ingot.png
 - [x] default_gold_lump.png
-- [ ] default_invisible_node_overlay.png
+- [-] default_invisible_node_overlay.png
 - [x] default_iron_lump.png
 - [x] default_item_smoke.png
 - [x] default_mese_crystal.png
@@ -588,8 +591,8 @@ Done: 441 of 447
 - [x] default_tool_woodpick.png
 - [x] default_tool_woodshovel.png
 - [x] default_tool_woodsword.png
-- [ ] default_torch_animated.png
-- [ ] default_torch_on_ceiling_animated.png
+- [-] default_torch_animated.png
+- [-] default_torch_on_ceiling_animated.png
 - [x] default_torch_on_floor.png
 - [x] gui_formbg.png
 - [x] gui_furnace_arrow_bg.png
@@ -602,7 +605,7 @@ Done: 441 of 447
 
 ### doors
 
-- [ ] doors_hidden_segment.png
+- [-] doors_hidden_segment.png
 - [x] doors_item_glass.png
 - [x] doors_item_obsidian_glass.png
 - [x] doors_item_steel.png

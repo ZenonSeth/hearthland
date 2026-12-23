@@ -174,7 +174,7 @@ stairs:stair_inner_wood all mtgwa_apple_wood.png
 stairs:stair_outer_wood all mtgwa_apple_wood.png
 default:fence_wood sides mtgwa_apple_fence.png
 default:fence_wood top,bottom mtgwa_apple_fence_top.png
-default:fence_wood inventory,wield default_fence_overlay.png^mtgwa_apple_fence.png^default_fence_overlay.png^[makealpha:255,126,126
+default:fence_wood inventory,wield default_fence_overlay.png^mtgwa_apple_fence_rail.png^default_fence_overlay.png^[makealpha:255,126,126
 default:fence_rail_wood all mtgwa_apple_fence_rail.png
 default:fence_rail_wood inventory,wield default_fence_rail_overlay.png^mtgwa_apple_fence_rail.png^default_fence_rail_overlay.png^[makealpha:255,126,126
 doors:gate_wood_closed all mtgwa_apple_gate_wood.png
@@ -186,7 +186,7 @@ stairs:stair_inner_junglewood all mtgwa_jungle_wood.png
 stairs:stair_outer_junglewood all mtgwa_jungle_wood.png
 default:fence_junglewood sides mtgwa_jungle_fence.png
 default:fence_junglewood top,bottom mtgwa_jungle_fence_top.png
-default:fence_junglewood inventory,wield default_fence_overlay.png^mtgwa_jungle_fence.png^default_fence_overlay.png^[makealpha:255,126,126
+default:fence_junglewood inventory,wield default_fence_overlay.png^mtgwa_jungle_fence_rail.png^default_fence_overlay.png^[makealpha:255,126,126
 default:fence_rail_junglewood all mtgwa_jungle_fence_rail.png
 default:fence_rail_junglewood inventory,wield default_fence_rail_overlay.png^mtgwa_jungle_fence_rail.png^default_fence_rail_overlay.png^[makealpha:255,126,126
 doors:gate_junglewood_closed all mtgwa_jungle_gate_wood.png
@@ -198,7 +198,7 @@ stairs:stair_inner_pine_wood all mtgwa_pine_wood.png
 stairs:stair_outer_pine_wood all mtgwa_pine_wood.png
 default:fence_pine_wood sides mtgwa_pine_fence.png
 default:fence_pine_wood top,bottom mtgwa_pine_fence_top.png
-default:fence_pine_wood inventory,wield default_fence_overlay.png^mtgwa_pine_fence.png^default_fence_overlay.png^[makealpha:255,126,126
+default:fence_pine_wood inventory,wield default_fence_overlay.png^mtgwa_pine_fence_rail.png^default_fence_overlay.png^[makealpha:255,126,126
 default:fence_rail_pine_wood all mtgwa_pine_fence_rail.png
 default:fence_rail_pine_wood inventory,wield default_fence_rail_overlay.png^mtgwa_pine_fence_rail.png^default_fence_rail_overlay.png^[makealpha:255,126,126
 doors:gate_pine_wood_closed all mtgwa_pine_gate_wood.png
@@ -210,7 +210,7 @@ stairs:stair_inner_acacia_wood all mtgwa_acacia_wood.png
 stairs:stair_outer_acacia_wood all mtgwa_acacia_wood.png
 default:fence_acacia_wood sides mtgwa_acacia_fence.png
 default:fence_acacia_wood top,bottom mtgwa_acacia_fence_top.png
-default:fence_acacia_wood inventory,wield default_fence_overlay.png^mtgwa_acacia_fence.png^default_fence_overlay.png^[makealpha:255,126,126
+default:fence_acacia_wood inventory,wield default_fence_overlay.png^mtgwa_acacia_fence_rail.png^default_fence_overlay.png^[makealpha:255,126,126
 default:fence_rail_acacia_wood all mtgwa_acacia_fence_rail.png
 default:fence_rail_acacia_wood inventory,wield default_fence_rail_overlay.png^mtgwa_acacia_fence_rail.png^default_fence_rail_overlay.png^[makealpha:255,126,126
 doors:gate_acacia_wood_closed all mtgwa_acacia_gate_wood.png
@@ -222,7 +222,7 @@ stairs:stair_inner_aspen_wood all mtgwa_aspen_wood.png
 stairs:stair_outer_aspen_wood all mtgwa_aspen_wood.png
 default:fence_aspen_wood sides mtgwa_aspen_fence.png
 default:fence_aspen_wood top,bottom mtgwa_aspen_fence_top.png
-default:fence_aspen_wood inventory,wield default_fence_overlay.png^mtgwa_aspen_fence.png^default_fence_overlay.png^[makealpha:255,126,126
+default:fence_aspen_wood inventory,wield default_fence_overlay.png^mtgwa_aspen_fence_rail.png^default_fence_overlay.png^[makealpha:255,126,126
 default:fence_rail_aspen_wood all mtgwa_aspen_fence_rail.png
 default:fence_rail_aspen_wood inventory,wield default_fence_rail_overlay.png^mtgwa_aspen_fence_rail.png^default_fence_rail_overlay.png^[makealpha:255,126,126
 doors:gate_aspen_wood_closed all mtgwa_aspen_gate_wood.png
