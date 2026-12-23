@@ -4,7 +4,7 @@ Textures of minetest_game. `[x]` = reworked in this pack, `[~]` = work in progre
 
 ## Status
 
-Last updated 2026-12-22.
+Last updated 2026-12-23.
 
 - Done and liked: dirt, dry dirt, grass, dry grass (russet), snow, the three sands, stone, desert stone, the three sandstones (painted from scratch in Krita, `.tools/sandstone/v9_krita_dressed/`, with stairs and slabs), cobble, desert cobble, mossy cobble (sides and top), and stone/desert stone/sandstone bricks and blocks (Krita dressed stone bases `.tools/masonry/v1/` + runtime overlays `mtgwa_brick_overlay.png` / `mtgwa_block_overlay.png` from `.tools/masonry/v3/`, with stairs and slabs).
 - Trees: apple bark and cut top (`.tools/trees/v3/`) and apple planks with stairs and slabs (`.tools/planks/v10/`, three boards per 32px tile with nails, not world-aligned so rotation works) done. Bark: one 32px tile per node, not world-aligned so rotated logs work, sides shaded to look rounded.
@@ -73,12 +73,14 @@ Last updated 2026-12-22.
 - GUI: dressed stone form background in a wooden frame, hotbar row slots, furnace fire and arrows, crafting arrow (`.tools/gui/v1/gen.py wire`, then `.tools/gui/v2/gen.py wire`) are done and liked.
 - Digging cracks (16 stages; the engine takes the count from height / width), item smoke and the bare hand (`.tools/crack_smoke_hand/v1/gen.py wire`, then `.tools/crack_smoke_hand/v2/gen.py wire` for the plain hand and `.tools/crack_smoke_hand/v3/gen.py wire` for the 70% opaque cracks) are done and liked.
 - Creative and craft guide icons (`.tools/menu_icons/v1/gen.py wire`, then `.tools/menu_icons/v2/gen.py wire` for the faint trash icon, which sits behind a slot, and `.tools/menu_icons/v3/gen.py wire` for the arrows; the furnace icon is the first frame of our lit furnace) are done and liked.
-- Player skin `character.png` (not counted below), the settler outfit, and the flat player sprites made from it (`.tools/player_skin/v1/gen.py wire settler`; `sam` and `traveller` are the other outfits) are done, not confirmed yet.
+- Player skin `character.png` (not counted below), the settler outfit, and the flat player sprites made from it (`.tools/player_skin/v1/gen.py wire settler`, then `.tools/player_skin/v2/gen.py wire` for the 64x32 skin; `sam` and `traveller` are the other outfits) are done and liked.
+- `character.png` must stay 64x32: `skinsdb` cuts its previews from fixed pixel positions, so a larger skin breaks them.
 - Not started: the helper overlays and the two unused torch files, all still unticked below.
 
 ## Notes
 
 - Other mods (not counted below): `moreores:silver_block` is done (`.tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`.tools/metal_blocks/v12/`), silver and mithril ores are done (`.tools/ores/v5/`), `basic_materials:brass_block` is done (`.tools/metal_blocks/v13/`).
+- `3d_armor` (not counted below, 166 textures) is all done and liked. The steel set with shield, previews and icons, and the character preview are done and liked (`.tools/armor/plate_v1/gen.py wire`, then `.tools/armor/plate_v3/gen.py wire` for the redrawn helmet and boots icons; build further metals from v3; the left and right legs overlap in the model, so `weld()` in `plate_v1/gen.py` makes the shared inner pixels equal (2 columns on leggings, 3 on boots), needed for every set; the shallow neckline is in `plate_v1/gen.py`, the first open one in `plate_v1/gen_open_neck.py`; `.tools/armor/model.py` renders sets on the real model). Bronze (hammered, leather trim), gold (red trim, `fluted` is used for now; `polished` and `feathered` are kept in `.tools/armor/metals_v2/`) and mithril (scaled, blue to violet, silver trim) with shields are done and liked (`.tools/armor/metals_v1/gen.py wire`, then `.tools/armor/metals_v2/gen.py wire <gold variant>` for bronze and gold, then `.tools/armor/mithril_v2/gen.py wire` for mithril with a scaled waist and shield and no rivets). Diamond and crystal (cut gem panels in thin gunmetal frames, sparkles and slight colour fringes) with shields are done and liked (`.tools/armor/gems_v3/gen.py wire`). Wood (planks tied with cord) and cactus (ribbed hide with spines and stitched edges) with plain and steel-rimmed enhanced shields are done and liked (`.tools/armor/plants_v1/gen.py wire`, then `.tools/armor/wood_v2/gen.py wire` for wood with single nailed boards on helmet and boots). Nether (rough dark plate with glowing cracks, `.tools/armor/nether_v1/gen.py wire`) and admin (see-through with cyan and magenta neon lines, `.tools/armor/admin_v1/gen.py wire`; worn armor pixels can only be fully opaque or fully clear) with shields are done and liked. Armor stands (wood on stone; cord, steel or copper fittings), faint slot icons and `inventory_plus_armor` are done and liked (`.tools/armor/stand_v1/gen.py wire`).
 - Scope: other mods covered are `moreores` (silver, mithril and the copper rail, listed under "moreores" below) and the brass block. Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
 - Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Every finished texture also exists under its original name as a 32x32 fallback, for nodes and mods not in override.txt (`.tools/fallbacks/v1/gen.py wire`; rerun it after changing a base texture, and add new world-aligned textures to it).
@@ -725,5 +727,6 @@ Blocks and ores are already done (see Notes). Make the lumps, ingots and tools t
 
 ## Later
 
-- [ ] Popular mods: `3d_armor` (wanted, in Hearthland itself, after the player skin), `unified_inventory` / `unified_inventory_plus` (probably)
+- [x] `3d_armor` (in Hearthland itself, see Notes)
+- [ ] Popular mods: `unified_inventory` / `unified_inventory_plus` (probably)
 - [ ] Before publishing, once all textures are final: run optipng (lossless) and/or pngquant (lossy, check the results by eye) on everything in `textures/`. Do it last, since rerunning any `.tools` script writes unoptimised files again.
