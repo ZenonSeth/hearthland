@@ -43,19 +43,22 @@ Last updated 2026-12-22.
 - Lava, still and flowing (`.tools/lava/v3/gen.py wire`, hard crust plates that drift, merge and split; `v2` has still plates in three crust amounts), done and liked.
 - Green and dry grass tops reworked to 16x16 nodes without broad patches (`.tools/grass_top/v2/gen.py wire` and `dry_v2/gen.py wire`), done and liked. `gen_grass.py` would overwrite them.
 - Trapdoors, steel bars, wall signs and the mese post light (`.tools/nodeboxes/v2/gen.py wire`) are done and liked.
-- Steel bar door with its icon, and the two sign icons (`.tools/nodeboxes/bar_door_v1/gen.py wire`) are done, not confirmed yet.
-- Not started: bones, cloud, the other full blocks still unticked below, rails/signs/torches, and items/entities/GUI apart from the icons ticked below.
+- Steel bar door with its icon, and the two sign icons (`.tools/nodeboxes/bar_door_v1/gen.py wire`) are done and liked.
+- Ladders and the torch with its icon (`.tools/ladder_torch/v2/gen.py wire`) are done and liked.
+- Rails: normal, powered and brake (`.tools/rails/v1/gen.py wire`), and the moreores copper rail (`.tools/rails/copper_v1/gen.py wire`), are done and liked.
+- Rail cart with its icon faces (`.tools/cart/v5/gen.py wire`, body covers the wheel tops, see-through below) is done and liked.
+- Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
 
 - Other mods (not counted below): `moreores:silver_block` is done (`.tools/metal_blocks/v11/`), `moreores:mithril_block` is done (`.tools/metal_blocks/v12/`), silver and mithril ores are done (`.tools/ores/v5/`), `basic_materials:brass_block` is done (`.tools/metal_blocks/v13/`).
-- Scope: other mods covered are those `moreores` ones and brass. Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
+- Scope: other mods covered are `moreores` (silver, mithril and the copper rail, listed under "moreores" below) and the brass block. Further mod support goes in separate texture packs. Planned: one combined pack for `basic_materials`, `moreblocks` and `moretrees` (the last from the existing `hearthland_more_trees`), and `technic`.
 - Metal block colours: steel is neutral grey (`.tools/metal_blocks/v4/`). Cool blue (option A in `.tools/metal_blocks/v3/colour_options.png`) is kept for silver; slightly warm (C) is a candidate for tin.
 - Every finished texture also exists under its original name as a 32x32 fallback, for nodes and mods not in override.txt (`.tools/fallbacks/v1/gen.py wire`; rerun it after changing a base texture, and add new world-aligned textures to it).
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 283 of 447
+Done: 303 of 447
 
 ## Full blocks (world-align candidates) (113/123)
 
@@ -396,27 +399,27 @@ Done: 283 of 447
 - [x] xpanes_trapdoor_steel_bar.png
 - [x] xpanes_trapdoor_steel_bar_side.png
 
-## Rails, signs, torches (2/24)
+## Rails, signs, torches (16/24)
 
 ### carts
 
-- [ ] carts_rail_crossing.png
-- [ ] carts_rail_crossing_brk.png
-- [ ] carts_rail_crossing_pwr.png
-- [ ] carts_rail_curved.png
-- [ ] carts_rail_curved_brk.png
-- [ ] carts_rail_curved_pwr.png
-- [ ] carts_rail_straight.png
-- [ ] carts_rail_straight_brk.png
-- [ ] carts_rail_straight_pwr.png
-- [ ] carts_rail_t_junction.png
-- [ ] carts_rail_t_junction_brk.png
-- [ ] carts_rail_t_junction_pwr.png
+- [x] carts_rail_crossing.png
+- [x] carts_rail_crossing_brk.png
+- [x] carts_rail_crossing_pwr.png
+- [x] carts_rail_curved.png
+- [x] carts_rail_curved_brk.png
+- [x] carts_rail_curved_pwr.png
+- [x] carts_rail_straight.png
+- [x] carts_rail_straight_brk.png
+- [x] carts_rail_straight_pwr.png
+- [x] carts_rail_t_junction.png
+- [x] carts_rail_t_junction_brk.png
+- [x] carts_rail_t_junction_pwr.png
 
 ### default
 
-- [ ] default_ladder_steel.png
-- [ ] default_ladder_wood.png
+- [x] default_ladder_steel.png
+- [x] default_ladder_wood.png
 
 ### farming
 
@@ -434,12 +437,12 @@ Done: 283 of 447
 - [ ] tnt_gunpowder_straight.png
 - [ ] tnt_gunpowder_t_junction.png
 
-## Mesh and other node models (6/7)
+## Mesh and other node models (7/7)
 
 ### default
 
 - [x] default_chest_inside.png
-- [ ] default_torch_on_floor_animated.png
+- [x] default_torch_on_floor_animated.png
 
 ### doors
 
@@ -452,7 +455,7 @@ Done: 283 of 447
 
 - [x] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (19/150)
+## Items, entities, GUI and overlays (24/150)
 
 ### beds
 
@@ -483,10 +486,10 @@ Done: 283 of 447
 
 ### carts
 
-- [ ] carts_cart.png
-- [ ] carts_cart_front.png
-- [ ] carts_cart_side.png
-- [ ] carts_cart_top.png
+- [x] carts_cart.png
+- [x] carts_cart_front.png
+- [x] carts_cart_side.png
+- [x] carts_cart_top.png
 
 ### creative
 
@@ -558,7 +561,7 @@ Done: 283 of 447
 - [ ] default_tool_woodsword.png
 - [ ] default_torch_animated.png
 - [ ] default_torch_on_ceiling_animated.png
-- [ ] default_torch_on_floor.png
+- [x] default_torch_on_floor.png
 - [ ] gui_formbg.png
 - [ ] gui_furnace_arrow_bg.png
 - [ ] gui_furnace_arrow_fg.png
@@ -669,6 +672,29 @@ Done: 283 of 447
 ### xpanes
 
 - [x] xpanes_item_steel_bar.png
+
+## moreores (4/18, not in the total)
+
+Blocks and ores are already done (see Notes). Make the lumps, ingots and tools together with the default ones, so they share shapes.
+
+- [x] moreores_copper_rail.png
+- [x] moreores_copper_rail_curved.png
+- [x] moreores_copper_rail_t_junction.png
+- [x] moreores_copper_rail_crossing.png
+- [ ] moreores_silver_lump.png
+- [ ] moreores_silver_ingot.png
+- [ ] moreores_mithril_lump.png
+- [ ] moreores_mithril_ingot.png
+- [ ] moreores_tool_silverpick.png
+- [ ] moreores_tool_silvershovel.png
+- [ ] moreores_tool_silveraxe.png
+- [ ] moreores_tool_silversword.png
+- [ ] moreores_tool_silverhoe.png
+- [ ] moreores_tool_mithrilpick.png
+- [ ] moreores_tool_mithrilshovel.png
+- [ ] moreores_tool_mithrilaxe.png
+- [ ] moreores_tool_mithrilsword.png
+- [ ] moreores_tool_mithrilhoe.png
 
 ## Later
 
