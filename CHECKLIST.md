@@ -67,7 +67,14 @@ Last updated 2026-12-22.
 - All 15 dyes, pigment in a wooden dish in the wool colours (`.tools/dyes/v1/gen.py wire`), done and liked.
 - Mese lamp, leaded glass panes around an octagon (`.tools/meselamp/v6/gen.py wire leaded`), done and liked.
 - Mese post light, one tall leaded pane with a small pane above and below (`.tools/meselamp/post_v1/gen.py wire`), done and liked. `.tools/nodeboxes/v2/gen.py wire` would overwrite it with the old design.
-- Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
+- Paper, both books, blueberries, glass fragments, screwdriver, binoculars and boat (`.tools/items_v1/gen.py wire`; the boat icons are renders of the game's model with our planks) are done and liked.
+- Snowball and mapping kit (`.tools/items_v2/gen.py wire`; rerun it after `items_v1`, which installs the old ones) are done and liked.
+- HUD: wooden hotbar with iron corners, brass selected slot, hearts and bubbles (`.tools/hud/v1/gen.py wire`, then `.tools/hud/v4/gen.py wire` for the see-through empty bubble and `.tools/hud/v5/gen.py wire` for both hearts) are done and liked. `heart_gone.png` and `bubble_gone.png` replace the engine's invisible ones (not counted below).
+- GUI: dressed stone form background in a wooden frame, hotbar row slots, furnace fire and arrows, crafting arrow (`.tools/gui/v1/gen.py wire`, then `.tools/gui/v2/gen.py wire`) are done and liked.
+- Digging cracks (16 stages; the engine takes the count from height / width), item smoke and the bare hand (`.tools/crack_smoke_hand/v1/gen.py wire`, then `.tools/crack_smoke_hand/v2/gen.py wire` for the plain hand and `.tools/crack_smoke_hand/v3/gen.py wire` for the 70% opaque cracks) are done and liked.
+- Creative and craft guide icons (`.tools/menu_icons/v1/gen.py wire`, then `.tools/menu_icons/v2/gen.py wire` for the faint trash icon, which sits behind a slot, and `.tools/menu_icons/v3/gen.py wire` for the arrows; the furnace icon is the first frame of our lit furnace) are done and liked.
+- Player skin `character.png` (not counted below), the settler outfit, and the flat player sprites made from it (`.tools/player_skin/v1/gen.py wire settler`; `sam` and `traveller` are the other outfits) are done, not confirmed yet.
+- Not started: the helper overlays and the two unused torch files, all still unticked below.
 
 ## Notes
 
@@ -78,7 +85,7 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks with `default_footprint.png` on top.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 403 of 447
+Done: 441 of 447
 
 ## Full blocks (world-align candidates) (123/123)
 
@@ -484,12 +491,12 @@ Done: 403 of 447
 
 ### binoculars
 
-- [ ] binoculars_binoculars.png
+- [x] binoculars_binoculars.png
 
 ### boats
 
-- [ ] boats_inventory.png
-- [ ] boats_wield.png
+- [x] boats_inventory.png
+- [x] boats_wield.png
 
 ### bucket
 
@@ -513,19 +520,19 @@ Done: 403 of 447
 
 ### creative
 
-- [ ] creative_clear_icon.png
-- [ ] creative_next_icon.png
-- [ ] creative_prev_icon.png
-- [ ] creative_search_icon.png
-- [ ] creative_trash_icon.png
+- [x] creative_clear_icon.png
+- [x] creative_next_icon.png
+- [x] creative_prev_icon.png
+- [x] creative_search_icon.png
+- [x] creative_trash_icon.png
 
 ### default
 
-- [ ] bubble.png
-- [ ] crack_anylength.png
-- [ ] default_blueberries.png
-- [ ] default_book.png
-- [ ] default_book_written.png
+- [x] bubble.png
+- [x] crack_anylength.png
+- [x] default_blueberries.png
+- [x] default_book.png
+- [x] default_book_written.png
 - [x] default_bookshelf_slot.png
 - [x] default_bronze_ingot.png
 - [x] default_clay_brick.png
@@ -537,20 +544,20 @@ Done: 403 of 447
 - [ ] default_fence_overlay.png
 - [ ] default_fence_rail_overlay.png
 - [x] default_flint.png
-- [ ] default_furnace_fire_bg.png
-- [ ] default_furnace_fire_fg.png
+- [x] default_furnace_fire_bg.png
+- [x] default_furnace_fire_fg.png
 - [x] default_gold_ingot.png
 - [x] default_gold_lump.png
 - [ ] default_invisible_node_overlay.png
 - [x] default_iron_lump.png
-- [ ] default_item_smoke.png
+- [x] default_item_smoke.png
 - [x] default_mese_crystal.png
 - [x] default_mese_crystal_fragment.png
 - [x] default_obsidian_shard.png
-- [ ] default_paper.png
+- [x] default_paper.png
 - [x] default_sign_steel.png
 - [x] default_sign_wood.png
-- [ ] default_snowball.png
+- [x] default_snowball.png
 - [x] default_steel_ingot.png
 - [x] default_stick.png
 - [x] default_tin_ingot.png
@@ -582,14 +589,14 @@ Done: 403 of 447
 - [ ] default_torch_animated.png
 - [ ] default_torch_on_ceiling_animated.png
 - [x] default_torch_on_floor.png
-- [ ] gui_formbg.png
-- [ ] gui_furnace_arrow_bg.png
-- [ ] gui_furnace_arrow_fg.png
-- [ ] gui_hb_bg.png
-- [ ] gui_hotbar.png
-- [ ] gui_hotbar_selected.png
-- [ ] heart.png
-- [ ] wieldhand.png
+- [x] gui_formbg.png
+- [x] gui_furnace_arrow_bg.png
+- [x] gui_furnace_arrow_fg.png
+- [x] gui_hb_bg.png
+- [x] gui_hotbar.png
+- [x] gui_hotbar_selected.png
+- [x] heart.png
+- [x] wieldhand.png
 
 ### doors
 
@@ -649,29 +656,29 @@ Done: 403 of 447
 
 ### map
 
-- [ ] map_mapping_kit.png
+- [x] map_mapping_kit.png
 
 ### mtg_craftguide
 
-- [ ] craftguide_clear_icon.png
-- [ ] craftguide_furnace.png
-- [ ] craftguide_next_icon.png
-- [ ] craftguide_prev_icon.png
-- [ ] craftguide_search_icon.png
-- [ ] craftguide_shapeless.png
+- [x] craftguide_clear_icon.png
+- [x] craftguide_furnace.png
+- [x] craftguide_next_icon.png
+- [x] craftguide_prev_icon.png
+- [x] craftguide_search_icon.png
+- [x] craftguide_shapeless.png
 
 ### player_api
 
-- [ ] player.png
-- [ ] player_back.png
+- [x] player.png
+- [x] player_back.png
 
 ### screwdriver
 
-- [ ] screwdriver.png
+- [x] screwdriver.png
 
 ### sfinv
 
-- [ ] sfinv_crafting_arrow.png
+- [x] sfinv_crafting_arrow.png
 
 ### tnt
 
@@ -686,7 +693,7 @@ Done: 403 of 447
 ### vessels
 
 - [x] vessels_drinking_glass_inv.png
-- [ ] vessels_glass_fragments.png
+- [x] vessels_glass_fragments.png
 - [x] vessels_shelf_slot.png
 
 ### xpanes
@@ -718,5 +725,5 @@ Blocks and ores are already done (see Notes). Make the lumps, ingots and tools t
 
 ## Later
 
-- [ ] Popular modpacks (not picked yet)
+- [ ] Popular mods: `3d_armor` (wanted, in Hearthland itself, after the player skin), `unified_inventory` / `unified_inventory_plus` (probably)
 - [ ] Before publishing, once all textures are final: run optipng (lossless) and/or pngquant (lossy, check the results by eye) on everything in `textures/`. Do it last, since rerunning any `.tools` script writes unoptimised files again.
