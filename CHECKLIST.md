@@ -47,6 +47,7 @@ Last updated 2026-12-22.
 - Ladders and the torch with its icon (`.tools/ladder_torch/v2/gen.py wire`) are done and liked.
 - Rails: normal, powered and brake (`.tools/rails/v1/gen.py wire`), and the moreores copper rail (`.tools/rails/copper_v1/gen.py wire`), are done and liked.
 - Rail cart with its icon faces (`.tools/cart/v5/gen.py wire`, body covers the wheel tops, see-through below) is done and liked.
+- TNT, gunpowder trails, TNT stick and explosion particles (`.tools/tnt/v2/gen.py wire`) are done and liked.
 - Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
@@ -58,9 +59,9 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks; only its `default_footprint.png` is old.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 303 of 447
+Done: 321 of 447
 
-## Full blocks (world-align candidates) (113/123)
+## Full blocks (world-align candidates) (116/123)
 
 ### bones
 
@@ -177,9 +178,9 @@ Done: 303 of 447
 
 ### tnt
 
-- [ ] tnt_bottom.png
-- [ ] tnt_side.png
-- [ ] tnt_top_burning_animated.png
+- [x] tnt_bottom.png
+- [x] tnt_side.png
+- [x] tnt_top_burning_animated.png
 
 ### vessels
 
@@ -399,7 +400,7 @@ Done: 303 of 447
 - [x] xpanes_trapdoor_steel_bar.png
 - [x] xpanes_trapdoor_steel_bar_side.png
 
-## Rails, signs, torches (16/24)
+## Rails, signs, torches (24/24)
 
 ### carts
 
@@ -428,14 +429,14 @@ Done: 303 of 447
 
 ### tnt
 
-- [ ] tnt_gunpowder_burning_crossing_animated.png
-- [ ] tnt_gunpowder_burning_curved_animated.png
-- [ ] tnt_gunpowder_burning_straight_animated.png
-- [ ] tnt_gunpowder_burning_t_junction_animated.png
-- [ ] tnt_gunpowder_crossing.png
-- [ ] tnt_gunpowder_curved.png
-- [ ] tnt_gunpowder_straight.png
-- [ ] tnt_gunpowder_t_junction.png
+- [x] tnt_gunpowder_burning_crossing_animated.png
+- [x] tnt_gunpowder_burning_curved_animated.png
+- [x] tnt_gunpowder_burning_straight_animated.png
+- [x] tnt_gunpowder_burning_t_junction_animated.png
+- [x] tnt_gunpowder_crossing.png
+- [x] tnt_gunpowder_curved.png
+- [x] tnt_gunpowder_straight.png
+- [x] tnt_gunpowder_t_junction.png
 
 ## Mesh and other node models (7/7)
 
@@ -455,7 +456,7 @@ Done: 303 of 447
 
 - [x] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (24/150)
+## Items, entities, GUI and overlays (31/150)
 
 ### beds
 
@@ -655,13 +656,13 @@ Done: 303 of 447
 
 ### tnt
 
-- [ ] tnt_blast.png
-- [ ] tnt_boom.png
-- [ ] tnt_gunpowder_inventory.png
-- [ ] tnt_smoke.png
-- [ ] tnt_tnt_stick.png
-- [ ] tnt_top.png
-- [ ] tnt_top_burning.png
+- [x] tnt_blast.png
+- [x] tnt_boom.png
+- [x] tnt_gunpowder_inventory.png
+- [x] tnt_smoke.png
+- [x] tnt_tnt_stick.png
+- [x] tnt_top.png
+- [x] tnt_top_burning.png
 
 ### vessels
 
