@@ -82,6 +82,8 @@ Last updated 2026-12-23.
 - Unified Inventory page arrows, search, trash slot, crafting arrows, clear, rotate and mapgen ore icons (`.tools/unified_inventory/icons_v1/gen.py wire`; search and clear are copies of the creative ones, so rerun it if those change) are done and liked.
 - Unified Inventory tab, category, bag and symbol icons (`.tools/unified_inventory/icons_v2/gen.py wire`) are done and liked.
 - Unified Inventory waypoint page and craft patterns (`.tools/unified_inventory/waypoints_v1/gen.py wire`; the button backgrounds, XYZ and `ui_no.png` are layered unscaled, so keep them all 32x32) are done and liked.
+- Pack preview `screenshot.png` (900x600) and eleven full-size page shots in `.tools/preview/v1/page/`, from a homestead built by `.tools/preview/v1/build.lua` on a scratch copy of the xlog2 seed (`shoot.sh`), are made; the preview is the left 3:2 part of `2_homestead_sun.png`.
+- Sun and moon (`.tools/sky/v1/gen.py wire`, not counted below; the engine draws plain squares without them, and the moon is painted dark because bloom lifts it) are done and liked.
 - Left as the original on purpose (`[-]` below): `default_invisible_node_overlay.png` (developer marker for hidden nodes), `doors_hidden_segment.png` (icon of a hidden node, never seen in normal play) and the two unused torch files.
 
 ## Notes
@@ -819,4 +821,4 @@ Skipped: `ui_group.png`, `ui_home_icon.png` and `pattern_rotate2.png` (unused), 
 
 - [x] `3d_armor` (in Hearthland itself, see Notes)
 - [x] `unified_inventory` / `unified_inventory_plus` (in Hearthland itself, 62 textures listed above)
-- [ ] Before publishing, once all textures are final: run optipng (lossless) and/or pngquant (lossy, check the results by eye) on everything in `textures/`. Do it last, since rerunning any `.tools` script writes unoptimised files again.
+- [x] PNGs optimised on 2026-12-23: `optipng -o4 -strip all` on everything (pixel-identical), then `pngquant --quality 85-100 --speed 1 --strip 256` only on fully opaque textures over 40 KB (on overlays it changes the colours hidden under transparent pixels) and on `screenshot.png`. Rerun both after any `.tools` script has written textures again.
