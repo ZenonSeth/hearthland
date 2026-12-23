@@ -53,6 +53,18 @@ Last updated 2026-12-22.
 - Lumps and flint, silver and mithril included (`.tools/lumps/v2/gen.py wire`), are done and liked.
 - Ingots, silver and mithril included (`.tools/ingots/v2/gen.py wire`, which also keeps our steel ingot when technic renames it to wrought iron), are done and liked.
 - Diamond, mese crystal and fragment, obsidian shard (`.tools/gems/v1/gen.py wire`) are done and liked.
+- Wooden tools and hoe (`.tools/tools/v3/gen.py wire`) are done and liked.
+- Stone tools and hoe, own chipped shapes (`.tools/tools/stone_v1/gen.py wire`), are done and liked.
+- Steel tools and hoe (`.tools/tools/metal_v1/gen.py wire steel`, shapes shared with the other metals) are done and liked.
+- Silver tools and hoe (`.tools/tools/metal_v1/gen.py wire silver`) are done and liked.
+- Bronze tools and hoe, plainer shapes (`.tools/tools/metal_v1/gen.py wire bronze`), are done and liked.
+- Mithril tools and hoe, plus the Farming Redo scythe (`farming_scythe_mithril.png`, not counted below), steel shapes drifting from blue to purple (`.tools/tools/metal_v1/gen.py wire mithril`), are done and liked.
+- Mese tools and hoe, own faceted crystal shapes held in steel sockets and prongs (`.tools/tools/crystal_v2/gen.py wire mese`; `crystal_v1` ties them on with cord instead), are done and liked.
+- Diamond tools and hoe, based on the mese shapes, with dark gunmetal fittings, handle caps and a flared hoe (`.tools/tools/crystal_v2/gen.py wire diamond`), are done and liked.
+- Stick, flint and steel, bug net and both keys (`.tools/hand_items/v1/gen.py wire`) are done and liked.
+- Steel buckets, empty and with water, river water and lava (`.tools/buckets/v1/gen.py wire`), are done and liked.
+- Wheat, flour, bread, cotton and string items (`.tools/farming/items_v1/gen.py wire`) are done and liked.
+- All 15 dyes, pigment in a wooden dish in the wool colours (`.tools/dyes/v1/gen.py wire`), done and liked.
 - Not started: bones, cloud, the other full blocks still unticked below, gunpowder, and items/entities/GUI apart from the icons ticked below.
 
 ## Notes
@@ -64,7 +76,7 @@ Last updated 2026-12-22.
 - `default:dirt_with_grass_footsteps` uses the fallbacks with `default_footprint.png` on top.
 - World-aligned art is 8x8 nodes (256x256, 32px per node).
 
-Done: 344 of 447
+Done: 403 of 447
 
 ## Full blocks (world-align candidates) (123/123)
 
@@ -461,7 +473,7 @@ Done: 344 of 447
 
 - [x] xpanes_door_steel_bar.png
 
-## Items, entities, GUI and overlays (47/150)
+## Items, entities, GUI and overlays (106/150)
 
 ### beds
 
@@ -479,10 +491,10 @@ Done: 344 of 447
 
 ### bucket
 
-- [ ] bucket.png
-- [ ] bucket_lava.png
-- [ ] bucket_river_water.png
-- [ ] bucket_water.png
+- [x] bucket.png
+- [x] bucket_lava.png
+- [x] bucket_river_water.png
+- [x] bucket_water.png
 
 ### butterflies
 
@@ -538,33 +550,33 @@ Done: 344 of 447
 - [x] default_sign_wood.png
 - [ ] default_snowball.png
 - [x] default_steel_ingot.png
-- [ ] default_stick.png
+- [x] default_stick.png
 - [x] default_tin_ingot.png
 - [x] default_tin_lump.png
-- [ ] default_tool_bronzeaxe.png
-- [ ] default_tool_bronzepick.png
-- [ ] default_tool_bronzeshovel.png
-- [ ] default_tool_bronzesword.png
-- [ ] default_tool_diamondaxe.png
-- [ ] default_tool_diamondpick.png
-- [ ] default_tool_diamondshovel.png
-- [ ] default_tool_diamondsword.png
-- [ ] default_tool_meseaxe.png
-- [ ] default_tool_mesepick.png
-- [ ] default_tool_meseshovel.png
-- [ ] default_tool_mesesword.png
-- [ ] default_tool_steelaxe.png
-- [ ] default_tool_steelpick.png
-- [ ] default_tool_steelshovel.png
-- [ ] default_tool_steelsword.png
-- [ ] default_tool_stoneaxe.png
-- [ ] default_tool_stonepick.png
-- [ ] default_tool_stoneshovel.png
-- [ ] default_tool_stonesword.png
-- [ ] default_tool_woodaxe.png
-- [ ] default_tool_woodpick.png
-- [ ] default_tool_woodshovel.png
-- [ ] default_tool_woodsword.png
+- [x] default_tool_bronzeaxe.png
+- [x] default_tool_bronzepick.png
+- [x] default_tool_bronzeshovel.png
+- [x] default_tool_bronzesword.png
+- [x] default_tool_diamondaxe.png
+- [x] default_tool_diamondpick.png
+- [x] default_tool_diamondshovel.png
+- [x] default_tool_diamondsword.png
+- [x] default_tool_meseaxe.png
+- [x] default_tool_mesepick.png
+- [x] default_tool_meseshovel.png
+- [x] default_tool_mesesword.png
+- [x] default_tool_steelaxe.png
+- [x] default_tool_steelpick.png
+- [x] default_tool_steelshovel.png
+- [x] default_tool_steelsword.png
+- [x] default_tool_stoneaxe.png
+- [x] default_tool_stonepick.png
+- [x] default_tool_stoneshovel.png
+- [x] default_tool_stonesword.png
+- [x] default_tool_woodaxe.png
+- [x] default_tool_woodpick.png
+- [x] default_tool_woodshovel.png
+- [x] default_tool_woodsword.png
 - [ ] default_torch_animated.png
 - [ ] default_torch_on_ceiling_animated.png
 - [x] default_torch_on_floor.png
@@ -587,51 +599,51 @@ Done: 344 of 447
 
 ### dye
 
-- [ ] dye_black.png
-- [ ] dye_blue.png
-- [ ] dye_brown.png
-- [ ] dye_cyan.png
-- [ ] dye_dark_green.png
-- [ ] dye_dark_grey.png
-- [ ] dye_green.png
-- [ ] dye_grey.png
-- [ ] dye_magenta.png
-- [ ] dye_orange.png
-- [ ] dye_pink.png
-- [ ] dye_red.png
-- [ ] dye_violet.png
-- [ ] dye_white.png
-- [ ] dye_yellow.png
+- [x] dye_black.png
+- [x] dye_blue.png
+- [x] dye_brown.png
+- [x] dye_cyan.png
+- [x] dye_dark_green.png
+- [x] dye_dark_grey.png
+- [x] dye_green.png
+- [x] dye_grey.png
+- [x] dye_magenta.png
+- [x] dye_orange.png
+- [x] dye_pink.png
+- [x] dye_red.png
+- [x] dye_violet.png
+- [x] dye_white.png
+- [x] dye_yellow.png
 
 ### farming
 
-- [ ] farming_bread.png
-- [ ] farming_cotton.png
-- [ ] farming_flour.png
-- [ ] farming_string.png
-- [ ] farming_tool_bronzehoe.png
-- [ ] farming_tool_diamondhoe.png
-- [ ] farming_tool_mesehoe.png
-- [ ] farming_tool_steelhoe.png
-- [ ] farming_tool_stonehoe.png
-- [ ] farming_tool_woodhoe.png
-- [ ] farming_wheat.png
+- [x] farming_bread.png
+- [x] farming_cotton.png
+- [x] farming_flour.png
+- [x] farming_string.png
+- [x] farming_tool_bronzehoe.png
+- [x] farming_tool_diamondhoe.png
+- [x] farming_tool_mesehoe.png
+- [x] farming_tool_steelhoe.png
+- [x] farming_tool_stonehoe.png
+- [x] farming_tool_woodhoe.png
+- [x] farming_wheat.png
 
 ### fire
 
 - [x] fire_basic_flame.png
-- [ ] fire_flint_steel.png
+- [x] fire_flint_steel.png
 
 ### fireflies
 
 - [x] fireflies_bottle.png
-- [ ] fireflies_bugnet.png
+- [x] fireflies_bugnet.png
 - [x] fireflies_firefly.png
 
 ### keys
 
-- [ ] keys_key.png
-- [ ] keys_key_skeleton.png
+- [x] keys_key.png
+- [x] keys_key_skeleton.png
 
 ### map
 
@@ -679,7 +691,7 @@ Done: 344 of 447
 
 - [x] xpanes_item_steel_bar.png
 
-## moreores (8/18, not in the total)
+## moreores (18/18, not in the total)
 
 Blocks and ores are already done (see Notes). Make the lumps, ingots and tools together with the default ones, so they share shapes.
 
@@ -691,16 +703,16 @@ Blocks and ores are already done (see Notes). Make the lumps, ingots and tools t
 - [x] moreores_silver_ingot.png
 - [x] moreores_mithril_lump.png
 - [x] moreores_mithril_ingot.png
-- [ ] moreores_tool_silverpick.png
-- [ ] moreores_tool_silvershovel.png
-- [ ] moreores_tool_silveraxe.png
-- [ ] moreores_tool_silversword.png
-- [ ] moreores_tool_silverhoe.png
-- [ ] moreores_tool_mithrilpick.png
-- [ ] moreores_tool_mithrilshovel.png
-- [ ] moreores_tool_mithrilaxe.png
-- [ ] moreores_tool_mithrilsword.png
-- [ ] moreores_tool_mithrilhoe.png
+- [x] moreores_tool_silverpick.png
+- [x] moreores_tool_silvershovel.png
+- [x] moreores_tool_silveraxe.png
+- [x] moreores_tool_silversword.png
+- [x] moreores_tool_silverhoe.png
+- [x] moreores_tool_mithrilpick.png
+- [x] moreores_tool_mithrilshovel.png
+- [x] moreores_tool_mithrilaxe.png
+- [x] moreores_tool_mithrilsword.png
+- [x] moreores_tool_mithrilhoe.png
 
 ## Later
 
